@@ -1,0 +1,82 @@
+{
+  "seriesId": "truyentuoitho-4133",
+  "title": "Ô long viện – siêu buồn cười",
+  "sourceUrl": "https://truyentuoitho.com/manga/o-long-vien-sieu-buon-cuoi/",
+  "complete": true,
+  "chapterCount": 10,
+  "pageCount": 1315,
+  "totalBytes": 282724672,
+  "chapters": [
+    {
+      "chapterId": "truyentuoitho-4133-tap-1",
+      "title": "Tập 1",
+      "pageCount": 134,
+      "totalBytes": 21841794,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-2",
+      "title": "Tập 2",
+      "pageCount": 133,
+      "totalBytes": 25472858,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-3",
+      "title": "Tập 3",
+      "pageCount": 134,
+      "totalBytes": 27210090,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-4",
+      "title": "Tập 4",
+      "pageCount": 130,
+      "totalBytes": 27400778,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-5",
+      "title": "Tập 5",
+      "pageCount": 131,
+      "totalBytes": 30373110,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-6",
+      "title": "Tập 6",
+      "pageCount": 134,
+      "totalBytes": 33446430,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-7",
+      "title": "Tập 7",
+      "pageCount": 134,
+      "totalBytes": 30512064,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-8",
+      "title": "Tập 8",
+      "pageCount": 134,
+      "totalBytes": 26626724,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-9",
+      "title": "Tập 9",
+      "pageCount": 118,
+      "totalBytes": 26860220,
+      "revision": 1
+    },
+    {
+      "chapterId": "truyentuoitho-4133-tap-10",
+      "title": "Tập 10",
+      "pageCount": 133,
+      "totalBytes": 32980604,
+      "revision": 1
+    }
+  ],
+  "completedAt": "2026-12-16T15:47:37.506Z"
+}

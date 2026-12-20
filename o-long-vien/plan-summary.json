@@ -1,0 +1,83 @@
+{
+  "postId": "3476",
+  "title": "Ô long viện",
+  "chapterCount": 12,
+  "imageChapters": 12,
+  "pdfChapters": 0,
+  "folderLinks": 0,
+  "imagePages": 1464,
+  "chapters": [
+    {
+      "id": "tap-1",
+      "title": "Tập 1",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-2",
+      "title": "Tập 2",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-3",
+      "title": "Tập 3",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-4",
+      "title": "Tập 4",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-5",
+      "title": "Tập 5",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-6",
+      "title": "Tập 6",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-7",
+      "title": "Tập 7",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-8",
+      "title": "Tập 8",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-9",
+      "title": "Tập 9",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-10",
+      "title": "Tập 10",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-11",
+      "title": "Tập 11",
+      "kind": "images",
+      "pages": 122
+    },
+    {
+      "id": "tap-12",
+      "title": "Tập 12",
+      "kind": "images",
+      "pages": 122
+    }
+  ]
+}

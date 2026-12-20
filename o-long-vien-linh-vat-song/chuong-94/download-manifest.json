@@ -1,0 +1,627 @@
+{
+  "chapterId": "truyentuoitho-2208-chuong-94",
+  "title": "Chương 94",
+  "url": "https://truyentuoitho.com/manga/o-long-vien-linh-vat-song-truyen-dai/chuong-94/",
+  "previewUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview",
+  "driveFileId": "1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc",
+  "complete": true,
+  "pageCount": 34,
+  "totalBytes": 44917100,
+  "pdf": {
+    "file": "original.pdf",
+    "bytes": 47379253,
+    "sha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427"
+  },
+  "extraction": "original-png",
+  "pages": [
+    {
+      "order": 1,
+      "file": "001.png",
+      "sha256": "63516d1052a3cb0d50090f7349c98bceebd0546b4cadd94c124f5141284699ef",
+      "bytes": 840705,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=1",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 1
+      },
+      "assetKey": "pages/63516d1052a3cb0d50090f7349c98bceebd0546b4cadd94c124f5141284699ef.png"
+    },
+    {
+      "order": 2,
+      "file": "002.png",
+      "sha256": "22611a4ac8fd2d1635e7b192547da96a90bd674ee4403bc57d66b41c32ae7aa4",
+      "bytes": 1315650,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=2",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 2
+      },
+      "assetKey": "pages/22611a4ac8fd2d1635e7b192547da96a90bd674ee4403bc57d66b41c32ae7aa4.png"
+    },
+    {
+      "order": 3,
+      "file": "003.png",
+      "sha256": "cc8650b7499772ce3db71262843688ed7f170de9225e97e65ea893c9f63380ea",
+      "bytes": 1276357,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=3",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 3
+      },
+      "assetKey": "pages/cc8650b7499772ce3db71262843688ed7f170de9225e97e65ea893c9f63380ea.png"
+    },
+    {
+      "order": 4,
+      "file": "004.png",
+      "sha256": "acd7e69b036054dcb6b548fcb054a8770a04a3b8c6028ab1ccba91402e0f73ba",
+      "bytes": 1278601,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=4",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 4
+      },
+      "assetKey": "pages/acd7e69b036054dcb6b548fcb054a8770a04a3b8c6028ab1ccba91402e0f73ba.png"
+    },
+    {
+      "order": 5,
+      "file": "005.png",
+      "sha256": "e5ae086bd816fba91b8c2fc680619a31573f41ed31599394fe941ee3793e3525",
+      "bytes": 1324369,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=5",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 5
+      },
+      "assetKey": "pages/e5ae086bd816fba91b8c2fc680619a31573f41ed31599394fe941ee3793e3525.png"
+    },
+    {
+      "order": 6,
+      "file": "006.png",
+      "sha256": "5ac6ccc134347ce33a7a948d7b6f1777d269c7cffca807f2ab4cfaaf4b249ec9",
+      "bytes": 1314761,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=6",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 6
+      },
+      "assetKey": "pages/5ac6ccc134347ce33a7a948d7b6f1777d269c7cffca807f2ab4cfaaf4b249ec9.png"
+    },
+    {
+      "order": 7,
+      "file": "007.png",
+      "sha256": "c772e64b421c3c2f6673631c8d901d0585287a529316dd105fe2c8dd38983363",
+      "bytes": 1268264,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=7",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 7
+      },
+      "assetKey": "pages/c772e64b421c3c2f6673631c8d901d0585287a529316dd105fe2c8dd38983363.png"
+    },
+    {
+      "order": 8,
+      "file": "008.png",
+      "sha256": "df238c7832fbf5e2b68b71cf7beb11ef9ff2154ebf475a13ee314e1d146ec4a3",
+      "bytes": 1306760,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=8",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 8
+      },
+      "assetKey": "pages/df238c7832fbf5e2b68b71cf7beb11ef9ff2154ebf475a13ee314e1d146ec4a3.png"
+    },
+    {
+      "order": 9,
+      "file": "009.png",
+      "sha256": "0194611475cff77448cfb5fc713a499e2c751410f5f2ac260d6f11b1f1cf14cf",
+      "bytes": 1231247,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=9",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 9
+      },
+      "assetKey": "pages/0194611475cff77448cfb5fc713a499e2c751410f5f2ac260d6f11b1f1cf14cf.png"
+    },
+    {
+      "order": 10,
+      "file": "010.png",
+      "sha256": "543d25cb08ef9c5cce960b0b3f6de339b07f898916d31fa4aad3c4cb4cbb86bc",
+      "bytes": 1257617,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=10",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 10
+      },
+      "assetKey": "pages/543d25cb08ef9c5cce960b0b3f6de339b07f898916d31fa4aad3c4cb4cbb86bc.png"
+    },
+    {
+      "order": 11,
+      "file": "011.png",
+      "sha256": "1d06f0cd4d1d0dafbe5833d8208cb1416e67227dce5b170951a3de3933594f7e",
+      "bytes": 1307551,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=11",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 11
+      },
+      "assetKey": "pages/1d06f0cd4d1d0dafbe5833d8208cb1416e67227dce5b170951a3de3933594f7e.png"
+    },
+    {
+      "order": 12,
+      "file": "012.png",
+      "sha256": "137db25a0d904a210f496a98ce963fa81b1c95d2e44cd4129b107a44a9030dc6",
+      "bytes": 1502318,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=12",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 12
+      },
+      "assetKey": "pages/137db25a0d904a210f496a98ce963fa81b1c95d2e44cd4129b107a44a9030dc6.png"
+    },
+    {
+      "order": 13,
+      "file": "013.png",
+      "sha256": "40a4ed854d634f76d121c37400d85466a07ab6cc45d0090f31fbaf870b95aa10",
+      "bytes": 1352803,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=13",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 13
+      },
+      "assetKey": "pages/40a4ed854d634f76d121c37400d85466a07ab6cc45d0090f31fbaf870b95aa10.png"
+    },
+    {
+      "order": 14,
+      "file": "014.png",
+      "sha256": "f82cb48f39011143f2c8c6b508fa6ed05a1f7763830160900ec613a10048c8c9",
+      "bytes": 1327064,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=14",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 14
+      },
+      "assetKey": "pages/f82cb48f39011143f2c8c6b508fa6ed05a1f7763830160900ec613a10048c8c9.png"
+    },
+    {
+      "order": 15,
+      "file": "015.png",
+      "sha256": "1f8463b73fe0bd9e233cf87aab1c6c23e18ade1c0c27522844971b2dd8a7ea6f",
+      "bytes": 1339772,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=15",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 15
+      },
+      "assetKey": "pages/1f8463b73fe0bd9e233cf87aab1c6c23e18ade1c0c27522844971b2dd8a7ea6f.png"
+    },
+    {
+      "order": 16,
+      "file": "016.png",
+      "sha256": "8c1cb47989c816be0d2bb3747f7051963dc604eb46086c6794fb01154fa12e6d",
+      "bytes": 1346764,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=16",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 16
+      },
+      "assetKey": "pages/8c1cb47989c816be0d2bb3747f7051963dc604eb46086c6794fb01154fa12e6d.png"
+    },
+    {
+      "order": 17,
+      "file": "017.png",
+      "sha256": "d332e1daa57feac36374e622f76ce97f8a0ea9a0c3bc06032dc5bcef0952fca3",
+      "bytes": 1364294,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=17",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 17
+      },
+      "assetKey": "pages/d332e1daa57feac36374e622f76ce97f8a0ea9a0c3bc06032dc5bcef0952fca3.png"
+    },
+    {
+      "order": 18,
+      "file": "018.png",
+      "sha256": "482fb348dcb950b07611c73097cba9bf478b4e8cd72851f437f15fa24fb5727f",
+      "bytes": 1253277,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=18",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 18
+      },
+      "assetKey": "pages/482fb348dcb950b07611c73097cba9bf478b4e8cd72851f437f15fa24fb5727f.png"
+    },
+    {
+      "order": 19,
+      "file": "019.png",
+      "sha256": "347a080821eedf2ae5eec171baf576cb9d1320af7f31d4566598ec5682eb0e6b",
+      "bytes": 1394001,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=19",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 19
+      },
+      "assetKey": "pages/347a080821eedf2ae5eec171baf576cb9d1320af7f31d4566598ec5682eb0e6b.png"
+    },
+    {
+      "order": 20,
+      "file": "020.png",
+      "sha256": "5cb9b603a132e7f41d3f74693740d3a9e169f80643a02d55b8aa50930102abf2",
+      "bytes": 1354825,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=20",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 20
+      },
+      "assetKey": "pages/5cb9b603a132e7f41d3f74693740d3a9e169f80643a02d55b8aa50930102abf2.png"
+    },
+    {
+      "order": 21,
+      "file": "021.png",
+      "sha256": "586b3180c781bec539bb80fd54cdae105c65abcb489d75e80768aef74b7d9bb5",
+      "bytes": 1406363,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=21",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 21
+      },
+      "assetKey": "pages/586b3180c781bec539bb80fd54cdae105c65abcb489d75e80768aef74b7d9bb5.png"
+    },
+    {
+      "order": 22,
+      "file": "022.png",
+      "sha256": "18cbf7e1f6b8cc9eff82475d1d119813e1c73cc89b079edcbf0a6a25d513610b",
+      "bytes": 1219901,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=22",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 22
+      },
+      "assetKey": "pages/18cbf7e1f6b8cc9eff82475d1d119813e1c73cc89b079edcbf0a6a25d513610b.png"
+    },
+    {
+      "order": 23,
+      "file": "023.png",
+      "sha256": "18a1dbe7ba9324d16d6ff79bb1072a30147fcee5ddb57ea02b0e05228615052b",
+      "bytes": 1353643,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=23",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 23
+      },
+      "assetKey": "pages/18a1dbe7ba9324d16d6ff79bb1072a30147fcee5ddb57ea02b0e05228615052b.png"
+    },
+    {
+      "order": 24,
+      "file": "024.png",
+      "sha256": "29176c631b638b140624d1f17d5ccd5ecc6a63b4d15cb9317626ab03ce0e5981",
+      "bytes": 1204538,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=24",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 24
+      },
+      "assetKey": "pages/29176c631b638b140624d1f17d5ccd5ecc6a63b4d15cb9317626ab03ce0e5981.png"
+    },
+    {
+      "order": 25,
+      "file": "025.png",
+      "sha256": "bc218450173b225f41a584a4b0b3e63f3f9c52e2127af4220f04ef1e48163f75",
+      "bytes": 1301892,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=25",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 25
+      },
+      "assetKey": "pages/bc218450173b225f41a584a4b0b3e63f3f9c52e2127af4220f04ef1e48163f75.png"
+    },
+    {
+      "order": 26,
+      "file": "026.png",
+      "sha256": "f573da5ad898ffc8c32f1b43d0d813c7ace02efcfecc1edf646182e0b148123a",
+      "bytes": 1379439,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=26",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 26
+      },
+      "assetKey": "pages/f573da5ad898ffc8c32f1b43d0d813c7ace02efcfecc1edf646182e0b148123a.png"
+    },
+    {
+      "order": 27,
+      "file": "027.png",
+      "sha256": "cee3eca3a90b1ce8cf1e5d729ae2114e209d4ea8d4251af4a31d00466e36b1c0",
+      "bytes": 1340997,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=27",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 27
+      },
+      "assetKey": "pages/cee3eca3a90b1ce8cf1e5d729ae2114e209d4ea8d4251af4a31d00466e36b1c0.png"
+    },
+    {
+      "order": 28,
+      "file": "028.png",
+      "sha256": "b81da7bd1dd07769e0a617a6ccd8ee416d5e6e7fa61e0e88cfb6b41336c54ce9",
+      "bytes": 1637684,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=28",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 28
+      },
+      "assetKey": "pages/b81da7bd1dd07769e0a617a6ccd8ee416d5e6e7fa61e0e88cfb6b41336c54ce9.png"
+    },
+    {
+      "order": 29,
+      "file": "029.png",
+      "sha256": "be8d446df749ba53db69ebe941fdff40e20f6f2dbaedf8621fd902775991c1b0",
+      "bytes": 1415398,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=29",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 29
+      },
+      "assetKey": "pages/be8d446df749ba53db69ebe941fdff40e20f6f2dbaedf8621fd902775991c1b0.png"
+    },
+    {
+      "order": 30,
+      "file": "030.png",
+      "sha256": "1af997097635c3e568a29e27385ac7b55d26bc309fb00762c60a58f210a54c19",
+      "bytes": 1267092,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=30",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 30
+      },
+      "assetKey": "pages/1af997097635c3e568a29e27385ac7b55d26bc309fb00762c60a58f210a54c19.png"
+    },
+    {
+      "order": 31,
+      "file": "031.png",
+      "sha256": "ce8acae052fdbb822d74482ab7dfef010d77abf5f9d563c62f848aebb1f35fc9",
+      "bytes": 1343566,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=31",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 31
+      },
+      "assetKey": "pages/ce8acae052fdbb822d74482ab7dfef010d77abf5f9d563c62f848aebb1f35fc9.png"
+    },
+    {
+      "order": 32,
+      "file": "032.png",
+      "sha256": "3921872e8ad988dca9dbf0cde8965315fd08ab3729fe9b941e318570cb8e26f9",
+      "bytes": 1470021,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=32",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 32
+      },
+      "assetKey": "pages/3921872e8ad988dca9dbf0cde8965315fd08ab3729fe9b941e318570cb8e26f9.png"
+    },
+    {
+      "order": 33,
+      "file": "033.png",
+      "sha256": "61f48f2007340a5042d1aca546404388601c2524ef70d635b08dc9b797874122",
+      "bytes": 1320976,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=33",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 33
+      },
+      "assetKey": "pages/61f48f2007340a5042d1aca546404388601c2524ef70d635b08dc9b797874122.png"
+    },
+    {
+      "order": 34,
+      "file": "034.png",
+      "sha256": "fbd81f2c4c2b62fe65a1b5373f1dec0c5cd6f169764f5989f539ea4f7102c371",
+      "bytes": 1298590,
+      "mime": "image/png",
+      "width": 768,
+      "height": 1137,
+      "sourceUrl": "https://drive.google.com/file/d/1VYxHKlVUrOrzUFsPqDRd6Flj9IRorBAc/preview#page=34",
+      "processing": {
+        "tool": "pdfimages",
+        "mode": "original-png",
+        "pdfSha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427",
+        "page": 34
+      },
+      "assetKey": "pages/fbd81f2c4c2b62fe65a1b5373f1dec0c5cd6f169764f5989f539ea4f7102c371.png"
+    }
+  ],
+  "completedAt": "2026-12-16T18:00:55.661Z",
+  "seriesId": "truyentuoitho-2208",
+  "db": {
+    "chapterId": "truyentuoitho-2208-chuong-94",
+    "revision": 1
+  },
+  "dbParts": [
+    {
+      "chapterId": "truyentuoitho-2208-chuong-94",
+      "revision": 1,
+      "title": "Chương 94",
+      "numberLabel": "94",
+      "sortKey": 95,
+      "sourcePageStart": 1,
+      "sourcePageEnd": 34,
+      "qa": {
+        "status": "pending",
+        "errors": [],
+        "warnings": [],
+        "pageCount": 34,
+        "totalBytes": 44917100
+      }
+    }
+  ],
+  "qa": {
+    "status": "pending",
+    "errors": [],
+    "warnings": [],
+    "pageCount": 34,
+    "totalBytes": 44917100
+  }
+}

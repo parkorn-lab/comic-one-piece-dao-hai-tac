@@ -1,0 +1,5068 @@
+{
+  "seriesId": "truyentuoitho-2208",
+  "title": "Ô Long Viện Linh Vật Sống",
+  "sourceUrl": "https://truyentuoitho.com/manga/o-long-vien-linh-vat-song-truyen-dai/",
+  "complete": true,
+  "chapterCount": 174,
+  "expectedChapters": 174,
+  "dbChapterCount": 174,
+  "pageCount": 5062,
+  "totalBytes": 6823235048,
+  "pdfBytes": 6996360815,
+  "chapters": [
+    {
+      "id": "chuong-1",
+      "title": "Chương 1",
+      "pageCount": 31,
+      "totalBytes": 97204555,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-1",
+          "revision": 1,
+          "title": "Chương 1",
+          "numberLabel": "1",
+          "sortKey": 1,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 31,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 31,
+            "totalBytes": 97204555
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 51739947,
+        "sha256": "b7fb6cf7dc3f220dd06f29d10c24e47a92c909d40e781cbe113b11280b137423"
+      }
+    },
+    {
+      "id": "chuong-2",
+      "title": "Chương 2",
+      "pageCount": 34,
+      "totalBytes": 100650507,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-2",
+          "revision": 1,
+          "title": "Chương 2",
+          "numberLabel": "2",
+          "sortKey": 2,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 100650507
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 54311379,
+        "sha256": "a9f366430aea4339912a5c9f50d6924a335297dd8ba2ff122da14f0387f4bfd1"
+      }
+    },
+    {
+      "id": "chuong-3",
+      "title": "Chương 3",
+      "pageCount": 28,
+      "totalBytes": 85483407,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-3",
+          "revision": 1,
+          "title": "Chương 3",
+          "numberLabel": "3",
+          "sortKey": 3,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 85483407
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45289270,
+        "sha256": "c24680bcc2e9136b4c152e53caeb1c2aef150e96ebb660c5f1e958e4d9967a8b"
+      }
+    },
+    {
+      "id": "chuong-4",
+      "title": "Chương 4",
+      "pageCount": 27,
+      "totalBytes": 77833830,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-4",
+          "revision": 1,
+          "title": "Chương 4",
+          "numberLabel": "4",
+          "sortKey": 4,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 77833830
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 41826801,
+        "sha256": "2aeff8c5d47696bac966b49409e6c1845dbffca0f6d37a2899f7bdee52b22885"
+      }
+    },
+    {
+      "id": "chuong-5",
+      "title": "Chương 5",
+      "pageCount": 33,
+      "totalBytes": 38103662,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-5",
+          "revision": 1,
+          "title": "Chương 5",
+          "numberLabel": "5",
+          "sortKey": 5,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 38103662
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 40405555,
+        "sha256": "2143a8b15a7d4bbf6b194da43bdd9acef740beb6a69338f7edfdb73b03b4c283"
+      }
+    },
+    {
+      "id": "chuong-6",
+      "title": "Chương 6",
+      "pageCount": 27,
+      "totalBytes": 32399266,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-6",
+          "revision": 1,
+          "title": "Chương 6",
+          "numberLabel": "6",
+          "sortKey": 6,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 32399266
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 34032881,
+        "sha256": "cd3e6c2b848aab3cc38a2d7071b5a6b66c050071936102d7092355ce940f9ed8"
+      }
+    },
+    {
+      "id": "chuong-7",
+      "title": "Chương 7",
+      "pageCount": 36,
+      "totalBytes": 43266492,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-7",
+          "revision": 1,
+          "title": "Chương 7",
+          "numberLabel": "7",
+          "sortKey": 7,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 36,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 36,
+            "totalBytes": 43266492
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45547977,
+        "sha256": "315a27bfc6a0dc9683b6b8d5e5b72e5790b3da2ca54df7e85bef27e995063106"
+      }
+    },
+    {
+      "id": "chuong-8",
+      "title": "Chương 8",
+      "pageCount": 22,
+      "totalBytes": 26874801,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-8",
+          "revision": 1,
+          "title": "Chương 8",
+          "numberLabel": "8",
+          "sortKey": 8,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 26874801
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 27965790,
+        "sha256": "66fa4aeead55bcdee908621180bbbdcfd8407a701a59ad8d92af0414d4bc3533"
+      }
+    },
+    {
+      "id": "chuong-9",
+      "title": "Chương 9",
+      "pageCount": 36,
+      "totalBytes": 42035328,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-9",
+          "revision": 1,
+          "title": "Chương 9",
+          "numberLabel": "9",
+          "sortKey": 9,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 36,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 36,
+            "totalBytes": 42035328
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 43991267,
+        "sha256": "d1a81f3884661f57cbb5e5b935457f174325cc96db3dc353a4891a2904f29089"
+      }
+    },
+    {
+      "id": "chuong-10",
+      "title": "Chương 10",
+      "pageCount": 26,
+      "totalBytes": 29456051,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-10",
+          "revision": 1,
+          "title": "Chương 10",
+          "numberLabel": "10",
+          "sortKey": 10,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 26,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 26,
+            "totalBytes": 29456051
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 31449398,
+        "sha256": "daec23f27b328b6c54c4fe65d61ed4cea1c8e155b41023ba3caae29e2eb99df1"
+      }
+    },
+    {
+      "id": "chuong-11",
+      "title": "Chương 11",
+      "pageCount": 40,
+      "totalBytes": 47016068,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-11",
+          "revision": 1,
+          "title": "Chương 11",
+          "numberLabel": "11",
+          "sortKey": 11,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 40,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 40,
+            "totalBytes": 47016068
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 49507526,
+        "sha256": "7290c0aef5bd42995022d0d3aa308dfa66f9d3d86486f6c216397239b4b56dc6"
+      }
+    },
+    {
+      "id": "chuong-12",
+      "title": "Chương 12",
+      "pageCount": 13,
+      "totalBytes": 15057089,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-12",
+          "revision": 1,
+          "title": "Chương 12",
+          "numberLabel": "12",
+          "sortKey": 12,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 13,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 13,
+            "totalBytes": 15057089
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 15706770,
+        "sha256": "542ab71bb26bd54abc422753739fa23a56773e68581466ff51ff09b8012b3c45"
+      }
+    },
+    {
+      "id": "chuong-13",
+      "title": "Chương 13",
+      "pageCount": 30,
+      "totalBytes": 36699593,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-13",
+          "revision": 1,
+          "title": "Chương 13",
+          "numberLabel": "13",
+          "sortKey": 13,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 36699593
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38741365,
+        "sha256": "26fe53781897916dd14f500490ad2202067c450cb24d857da577d337475263ad"
+      }
+    },
+    {
+      "id": "chuong-13-2",
+      "title": "Chương 13",
+      "pageCount": 30,
+      "totalBytes": 36699593,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-13-2",
+          "revision": 1,
+          "title": "Chương 13",
+          "numberLabel": "13",
+          "sortKey": 14,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 36699593
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38741365,
+        "sha256": "26fe53781897916dd14f500490ad2202067c450cb24d857da577d337475263ad"
+      }
+    },
+    {
+      "id": "chuong-14",
+      "title": "Chương 14",
+      "pageCount": 24,
+      "totalBytes": 31468784,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-14",
+          "revision": 1,
+          "title": "Chương 14",
+          "numberLabel": "14",
+          "sortKey": 15,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 24,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 24,
+            "totalBytes": 31468784
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 32841121,
+        "sha256": "f647701b334ee497192802f4eae7461bad3606bc0ac21adf50f9b64b7094cc9a"
+      }
+    },
+    {
+      "id": "chuong-15",
+      "title": "Chương 15",
+      "pageCount": 40,
+      "totalBytes": 51547393,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-15",
+          "revision": 1,
+          "title": "Chương 15",
+          "numberLabel": "15",
+          "sortKey": 16,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 40,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 40,
+            "totalBytes": 51547393
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 54771885,
+        "sha256": "4693bcf49ef3a255e5cd6e965ec7c06e5ff7656cd681a2ff0afedee6dccfa731"
+      }
+    },
+    {
+      "id": "chuong-16",
+      "title": "Chương 16",
+      "pageCount": 22,
+      "totalBytes": 28563647,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-16",
+          "revision": 1,
+          "title": "Chương 16",
+          "numberLabel": "16",
+          "sortKey": 17,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 28563647
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 30525996,
+        "sha256": "d25741a0dff74f10e6ca17e059ca56a7d5ee535b94009686984402bd2ef5c498"
+      }
+    },
+    {
+      "id": "chuong-17",
+      "title": "Chương 17",
+      "pageCount": 41,
+      "totalBytes": 51545284,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-17",
+          "revision": 1,
+          "title": "Chương 17",
+          "numberLabel": "17",
+          "sortKey": 18,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 41,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 41,
+            "totalBytes": 51545284
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 54283111,
+        "sha256": "15f74876101a1a47ca50c9fc133f9ed0c4b5578d7e118f79ad93b940fca7993a"
+      }
+    },
+    {
+      "id": "chuong-18",
+      "title": "Chương 18",
+      "pageCount": 29,
+      "totalBytes": 37355780,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-18",
+          "revision": 1,
+          "title": "Chương 18",
+          "numberLabel": "18",
+          "sortKey": 19,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "1 trang trùng nội dung với trang khác."
+            ],
+            "pageCount": 29,
+            "totalBytes": 37355780
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39068088,
+        "sha256": "c80c4c60848c453d86d06961a244cd7165ecf7a19f543f23ae611c50e0035cf7"
+      }
+    },
+    {
+      "id": "chuong-19",
+      "title": "Chương 19",
+      "pageCount": 18,
+      "totalBytes": 22023958,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-19",
+          "revision": 1,
+          "title": "Chương 19",
+          "numberLabel": "19",
+          "sortKey": 20,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 18,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 18,
+            "totalBytes": 22023958
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 23270175,
+        "sha256": "10f847c9b3792646a95e076e1923553ff422c36331fb9e65e58519c06c8ea073"
+      }
+    },
+    {
+      "id": "chuong-20",
+      "title": "Chương 20",
+      "pageCount": 25,
+      "totalBytes": 31412782,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-20",
+          "revision": 1,
+          "title": "Chương 20",
+          "numberLabel": "20",
+          "sortKey": 21,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 31412782
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 33000994,
+        "sha256": "bc432644334d0db15506a81a7e608deeb19aa9e97f53b448b60085bf82ab54b8"
+      }
+    },
+    {
+      "id": "chuong-21",
+      "title": "Chương 21",
+      "pageCount": 22,
+      "totalBytes": 27462321,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-21",
+          "revision": 1,
+          "title": "Chương 21",
+          "numberLabel": "21",
+          "sortKey": 22,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 27462321
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 28681261,
+        "sha256": "c34508f8658d0c1f60da4645dfedf89dd19afb661c2ef34157ea0b3199fff8a5"
+      }
+    },
+    {
+      "id": "chuong-22",
+      "title": "Chương 22",
+      "pageCount": 18,
+      "totalBytes": 20833038,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-22",
+          "revision": 1,
+          "title": "Chương 22",
+          "numberLabel": "22",
+          "sortKey": 23,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 18,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 18,
+            "totalBytes": 20833038
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 21790353,
+        "sha256": "174ef626976ec6486ef06c5b585d6ecc402d59e70c4cb51ef3f2dc14f7ee1716"
+      }
+    },
+    {
+      "id": "chuong-23",
+      "title": "Chương 23",
+      "pageCount": 35,
+      "totalBytes": 42809854,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-23",
+          "revision": 1,
+          "title": "Chương 23",
+          "numberLabel": "23",
+          "sortKey": 24,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 42809854
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45354958,
+        "sha256": "715ca85c7f6d0d1baffb0ab846f68a9c0d0fa070db537736eb89697a949cbe60"
+      }
+    },
+    {
+      "id": "chuong-24",
+      "title": "Chương 24",
+      "pageCount": 39,
+      "totalBytes": 47953907,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-24",
+          "revision": 1,
+          "title": "Chương 24",
+          "numberLabel": "24",
+          "sortKey": 25,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 39,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 39,
+            "totalBytes": 47953907
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 50389385,
+        "sha256": "d404f168da01cefa0f6de10bb7c232b66cf93afc2365f878e9125d794830e582"
+      }
+    },
+    {
+      "id": "chuong-25",
+      "title": "Chương 25",
+      "pageCount": 31,
+      "totalBytes": 43728040,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-25",
+          "revision": 1,
+          "title": "Chương 25",
+          "numberLabel": "25",
+          "sortKey": 26,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 31,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 31,
+            "totalBytes": 43728040
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 46102348,
+        "sha256": "87a5bb819fe1fd1fbc42641d23a09311735adfa9ff0761e75d4961ac98205f4b"
+      }
+    },
+    {
+      "id": "chuong-26",
+      "title": "Chương 26",
+      "pageCount": 23,
+      "totalBytes": 31945696,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-26",
+          "revision": 1,
+          "title": "Chương 26",
+          "numberLabel": "26",
+          "sortKey": 27,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 23,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 23,
+            "totalBytes": 31945696
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 33280182,
+        "sha256": "55d779da54c66df75ce042333d26db7bdbdb78e23df685614493a2bfceeed357"
+      }
+    },
+    {
+      "id": "chuong-27",
+      "title": "Chương 27",
+      "pageCount": 35,
+      "totalBytes": 47737324,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-27",
+          "revision": 1,
+          "title": "Chương 27",
+          "numberLabel": "27",
+          "sortKey": 28,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 47737324
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 50184918,
+        "sha256": "438b55b5d5d470f9ad49eece3626d3c4b180628296c7f41e38977dc8c08fc611"
+      }
+    },
+    {
+      "id": "chuong-28",
+      "title": "Chương 28",
+      "pageCount": 28,
+      "totalBytes": 35019444,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-28",
+          "revision": 1,
+          "title": "Chương 28",
+          "numberLabel": "28",
+          "sortKey": 29,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 35019444
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37496367,
+        "sha256": "c5c07c82edeb709ee818e526d76d5c7b1b7430c0d29ae36e00801ec1b9818ed1"
+      }
+    },
+    {
+      "id": "chuong-29",
+      "title": "Chương 29",
+      "pageCount": 18,
+      "totalBytes": 23225798,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-29",
+          "revision": 1,
+          "title": "Chương 29",
+          "numberLabel": "29",
+          "sortKey": 30,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 18,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 18,
+            "totalBytes": 23225798
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 24309485,
+        "sha256": "564e4092fc06a24a9d68ab2cdc4ab8faaa7e22435ea1f5f7c7310d48c8cf05f7"
+      }
+    },
+    {
+      "id": "chuong-30",
+      "title": "Chương 30",
+      "pageCount": 24,
+      "totalBytes": 32352983,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-30",
+          "revision": 1,
+          "title": "Chương 30",
+          "numberLabel": "30",
+          "sortKey": 31,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 24,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 24,
+            "totalBytes": 32352983
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 33874270,
+        "sha256": "da994f6b814cd736d30ff3af3b6328104eda87358d0e8f6b081d418b6b00ee1e"
+      }
+    },
+    {
+      "id": "chuong-31",
+      "title": "Chương 31",
+      "pageCount": 40,
+      "totalBytes": 55838328,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-31",
+          "revision": 1,
+          "title": "Chương 31",
+          "numberLabel": "31",
+          "sortKey": 32,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 40,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 40,
+            "totalBytes": 55838328
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 57621859,
+        "sha256": "e8d5da7ea64b477ebd32ca36a5e9fd11bff564b5b70f5442faecfde2568cb78f"
+      }
+    },
+    {
+      "id": "chuong-32",
+      "title": "Chương 32",
+      "pageCount": 33,
+      "totalBytes": 42378352,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-32",
+          "revision": 1,
+          "title": "Chương 32",
+          "numberLabel": "32",
+          "sortKey": 33,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 42378352
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 44137590,
+        "sha256": "e12e80b5aa69ef03d008266cacc9c4f0a0411eb19c630b8eff696249491d9cce"
+      }
+    },
+    {
+      "id": "chuong-33",
+      "title": "Chương 33",
+      "pageCount": 22,
+      "totalBytes": 28354207,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-33",
+          "revision": 1,
+          "title": "Chương 33",
+          "numberLabel": "33",
+          "sortKey": 34,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 28354207
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 29566734,
+        "sha256": "5c8a695f38e56eb09a235432c1cf6260c077967756148a8e39f08eab43f93145"
+      }
+    },
+    {
+      "id": "chuong-34",
+      "title": "Chương 34",
+      "pageCount": 27,
+      "totalBytes": 36307674,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-34",
+          "revision": 1,
+          "title": "Chương 34",
+          "numberLabel": "34",
+          "sortKey": 35,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 36307674
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37311880,
+        "sha256": "6f854258d7ea45d2b8a80f5cf1831280529bd4a43e085b7bb917c42cc13d2dd7"
+      }
+    },
+    {
+      "id": "chuong-35",
+      "title": "Chương 35",
+      "pageCount": 32,
+      "totalBytes": 41445194,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-35",
+          "revision": 1,
+          "title": "Chương 35",
+          "numberLabel": "35",
+          "sortKey": 36,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 32,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 32,
+            "totalBytes": 41445194
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 43002690,
+        "sha256": "720bfce64a2df49731cd31786ead802eb452b1229c0d5d8db58c4a8c39b718b8"
+      }
+    },
+    {
+      "id": "chuong-36",
+      "title": "Chương 36",
+      "pageCount": 33,
+      "totalBytes": 42958127,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-36",
+          "revision": 1,
+          "title": "Chương 36",
+          "numberLabel": "36",
+          "sortKey": 37,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 42958127
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 44714960,
+        "sha256": "e6384e01245f6ff639a8371b2b69a1fbe8be9aa235a62c75d7eed62b210c55f6"
+      }
+    },
+    {
+      "id": "chuong-37",
+      "title": "Chương 37",
+      "pageCount": 26,
+      "totalBytes": 33175370,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-37",
+          "revision": 1,
+          "title": "Chương 37",
+          "numberLabel": "37",
+          "sortKey": 38,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 26,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 26,
+            "totalBytes": 33175370
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 34615818,
+        "sha256": "ac2ab77ee9219acb1ffa02a52c0ed3f7a5a94672d9cf8261c8ab4a98c5e7d7ac"
+      }
+    },
+    {
+      "id": "chuong-38",
+      "title": "Chương 38",
+      "pageCount": 29,
+      "totalBytes": 36747266,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-38",
+          "revision": 1,
+          "title": "Chương 38",
+          "numberLabel": "38",
+          "sortKey": 39,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 36747266
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38393207,
+        "sha256": "281ea6ef3b1cd66afef8ce9575f5066328a2dc9800b39508e4d2c56cd5b17623"
+      }
+    },
+    {
+      "id": "chuong-39",
+      "title": "Chương 39",
+      "pageCount": 24,
+      "totalBytes": 30625897,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-39",
+          "revision": 1,
+          "title": "Chương 39",
+          "numberLabel": "39",
+          "sortKey": 40,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 24,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 24,
+            "totalBytes": 30625897
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 32040400,
+        "sha256": "4c694e2b8aa01c6b1d810b19226efc9dc832f415a3e230a34c34a33d2f661cb0"
+      }
+    },
+    {
+      "id": "chuong-40",
+      "title": "Chương 40",
+      "pageCount": 33,
+      "totalBytes": 44017267,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-40",
+          "revision": 1,
+          "title": "Chương 40",
+          "numberLabel": "40",
+          "sortKey": 41,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 44017267
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45677624,
+        "sha256": "8136915cad8ee035d1a6c262fc90a2ce0b7a31f88b52e2c3b9c49af97729bf5d"
+      }
+    },
+    {
+      "id": "chuong-41",
+      "title": "Chương 41",
+      "pageCount": 24,
+      "totalBytes": 31551789,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-41",
+          "revision": 1,
+          "title": "Chương 41",
+          "numberLabel": "41",
+          "sortKey": 42,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 24,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 24,
+            "totalBytes": 31551789
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 32990793,
+        "sha256": "94f38be3626d59e4b65b424f95b72d7497b0837bbd9aa4d73f4be17f35f32d9f"
+      }
+    },
+    {
+      "id": "chuong-42",
+      "title": "Chương 42",
+      "pageCount": 30,
+      "totalBytes": 39490508,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-42",
+          "revision": 1,
+          "title": "Chương 42",
+          "numberLabel": "42",
+          "sortKey": 43,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 39490508
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 41088330,
+        "sha256": "cff5ca64f09a8c337ad9d38fef55f089b849443ad19db5e96a36a18e24916250"
+      }
+    },
+    {
+      "id": "chuong-43",
+      "title": "Chương 43",
+      "pageCount": 34,
+      "totalBytes": 45229643,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-43",
+          "revision": 1,
+          "title": "Chương 43",
+          "numberLabel": "43",
+          "sortKey": 44,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 45229643
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 47012006,
+        "sha256": "a3fc86044a3af0758788cef1ad4ff11d591bd323193eac01e8a46101e1af550f"
+      }
+    },
+    {
+      "id": "chuong-44",
+      "title": "Chương 44",
+      "pageCount": 27,
+      "totalBytes": 35081885,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-44",
+          "revision": 1,
+          "title": "Chương 44",
+          "numberLabel": "44",
+          "sortKey": 45,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 35081885
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37147456,
+        "sha256": "5cffac99919f6242ea3943d9c16f2dc490c4a62f89e0ba61670a12c26ab94735"
+      }
+    },
+    {
+      "id": "chuong-45",
+      "title": "Chương 45",
+      "pageCount": 34,
+      "totalBytes": 45389561,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-45",
+          "revision": 1,
+          "title": "Chương 45",
+          "numberLabel": "45",
+          "sortKey": 46,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 45389561
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 47551525,
+        "sha256": "d4f530d7cd25220284c5d2e1e1306fac0aad9278a995832edcb07f61fb7988cb"
+      }
+    },
+    {
+      "id": "chuong-46",
+      "title": "Chương 46",
+      "pageCount": 25,
+      "totalBytes": 31195539,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-46",
+          "revision": 1,
+          "title": "Chương 46",
+          "numberLabel": "46",
+          "sortKey": 47,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 31195539
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 32173934,
+        "sha256": "c4ac1c549201b5a717615036bd7dfee2db84dcd7042eb576d3545f8173749a61"
+      }
+    },
+    {
+      "id": "chuong-47",
+      "title": "Chương 47",
+      "pageCount": 26,
+      "totalBytes": 32677380,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-47",
+          "revision": 1,
+          "title": "Chương 47",
+          "numberLabel": "47",
+          "sortKey": 48,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 26,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 26,
+            "totalBytes": 32677380
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 34218026,
+        "sha256": "48c78ffdce35a97b21f0950103bb421b5608b85ab8c4e77d9574b75cca853da0"
+      }
+    },
+    {
+      "id": "chuong-48",
+      "title": "Chương 48",
+      "pageCount": 33,
+      "totalBytes": 43564646,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-48",
+          "revision": 1,
+          "title": "Chương 48",
+          "numberLabel": "48",
+          "sortKey": 49,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 43564646
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 46138974,
+        "sha256": "a236f953479700564956e968e7b5ef34476cb2dd33337c543ce3b864bf4cc044"
+      }
+    },
+    {
+      "id": "chuong-49",
+      "title": "Chương 49",
+      "pageCount": 28,
+      "totalBytes": 36985011,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-49",
+          "revision": 1,
+          "title": "Chương 49",
+          "numberLabel": "49",
+          "sortKey": 50,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 36985011
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38901693,
+        "sha256": "d726bd62a165b854077a2762eaad3b46f3903c199c0b1dc45703023bc2f51443"
+      }
+    },
+    {
+      "id": "chuong-50",
+      "title": "Chương 50",
+      "pageCount": 35,
+      "totalBytes": 46043742,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-50",
+          "revision": 1,
+          "title": "Chương 50",
+          "numberLabel": "50",
+          "sortKey": 51,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 46043742
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 48075154,
+        "sha256": "d261c41e19badb58074dcb22def43d221bb474b1b3ae51e10f5ef2527f3ce644"
+      }
+    },
+    {
+      "id": "chuong-51",
+      "title": "Chương 51",
+      "pageCount": 27,
+      "totalBytes": 35774468,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-51",
+          "revision": 1,
+          "title": "Chương 51",
+          "numberLabel": "51",
+          "sortKey": 52,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 35774468
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37482807,
+        "sha256": "bbb5d1ee4e07e6e6c1853755f065ce978fcb5ab00f32381bb3e42171122794e8"
+      }
+    },
+    {
+      "id": "chuong-52",
+      "title": "Chương 52",
+      "pageCount": 25,
+      "totalBytes": 33323888,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-52",
+          "revision": 1,
+          "title": "Chương 52",
+          "numberLabel": "52",
+          "sortKey": 53,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 33323888
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 35378700,
+        "sha256": "893112993ab9b71af8dc152ace5010486ccc96814b5bbaace8127e72d4f49afe"
+      }
+    },
+    {
+      "id": "chuong-53",
+      "title": "Chương 53",
+      "pageCount": 32,
+      "totalBytes": 42702266,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-53",
+          "revision": 1,
+          "title": "Chương 53",
+          "numberLabel": "53",
+          "sortKey": 54,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 32,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 32,
+            "totalBytes": 42702266
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45156200,
+        "sha256": "6e2e02b602c56b192f6037e4641885698aea92d2f3371c6c583896372bbf7230"
+      }
+    },
+    {
+      "id": "chuong-54",
+      "title": "Chương 54",
+      "pageCount": 20,
+      "totalBytes": 26925868,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-54",
+          "revision": 1,
+          "title": "Chương 54",
+          "numberLabel": "54",
+          "sortKey": 55,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 20,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 20,
+            "totalBytes": 26925868
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 28187570,
+        "sha256": "075f19329f5f5687d824dae67d5adbc6cac2a36207f0c0012027ba965c2331d5"
+      }
+    },
+    {
+      "id": "chuong-55",
+      "title": "Chương 55",
+      "pageCount": 22,
+      "totalBytes": 29806093,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-55",
+          "revision": 1,
+          "title": "Chương 55",
+          "numberLabel": "55",
+          "sortKey": 56,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 29806093
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 31450359,
+        "sha256": "20fa94e1788c949dafb1e67c26d9c34c85110c72ab506e7adcf2e11b60ac826b"
+      }
+    },
+    {
+      "id": "chuong-56",
+      "title": "Chương 56",
+      "pageCount": 22,
+      "totalBytes": 29961165,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-56",
+          "revision": 1,
+          "title": "Chương 56",
+          "numberLabel": "56",
+          "sortKey": 57,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 29961165
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 31662321,
+        "sha256": "da2d4f6ddcdc6546b055a4fe818ee8edeef5419535f6c25297a8c7300b0d79b1"
+      }
+    },
+    {
+      "id": "chuong-57",
+      "title": "Chương 57",
+      "pageCount": 23,
+      "totalBytes": 27297970,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-57",
+          "revision": 1,
+          "title": "Chương 57",
+          "numberLabel": "57",
+          "sortKey": 58,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 23,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 23,
+            "totalBytes": 27297970
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 29316724,
+        "sha256": "165a179a8c1b24efb04f236404d77245116963896efaacf8ca707f254c1f9cb9"
+      }
+    },
+    {
+      "id": "chuong-58",
+      "title": "Chương 58",
+      "pageCount": 29,
+      "totalBytes": 36950048,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-58",
+          "revision": 1,
+          "title": "Chương 58",
+          "numberLabel": "58",
+          "sortKey": 59,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 36950048
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39138949,
+        "sha256": "83ba9d1cad6210f83f78249fdd0b2173de94dc42bf454a91069c6ebec3f3ba5b"
+      }
+    },
+    {
+      "id": "chuong-59",
+      "title": "Chương 59",
+      "pageCount": 30,
+      "totalBytes": 38449503,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-59",
+          "revision": 1,
+          "title": "Chương 59",
+          "numberLabel": "59",
+          "sortKey": 60,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 38449503
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 40703586,
+        "sha256": "e29f41ed23978bfca60a926e520641d2dc89ffdf743fd7d4ae8c8347fbbc724e"
+      }
+    },
+    {
+      "id": "chuong-60",
+      "title": "Chương 60",
+      "pageCount": 33,
+      "totalBytes": 40711784,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-60",
+          "revision": 1,
+          "title": "Chương 60",
+          "numberLabel": "60",
+          "sortKey": 61,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 40711784
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 43429858,
+        "sha256": "2fe0029c6298080edf15eaeb9922441ccf93e7274c027a42d13e07e754f41da6"
+      }
+    },
+    {
+      "id": "chuong-61",
+      "title": "Chương 61",
+      "pageCount": 24,
+      "totalBytes": 29030490,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-61",
+          "revision": 1,
+          "title": "Chương 61",
+          "numberLabel": "61",
+          "sortKey": 62,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 24,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 24,
+            "totalBytes": 29030490
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 30748655,
+        "sha256": "391d099a9f45a730de850e75474de9343f31aa130efb1bf328d878b85d1eb65c"
+      }
+    },
+    {
+      "id": "chuong-62",
+      "title": "Chương 62",
+      "pageCount": 37,
+      "totalBytes": 47495337,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-62",
+          "revision": 1,
+          "title": "Chương 62",
+          "numberLabel": "62",
+          "sortKey": 63,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 37,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 37,
+            "totalBytes": 47495337
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 50508767,
+        "sha256": "840bea13b5671a2c0b7054e66fb4d96ef9045b457c5cd6a5c489d72ef43492cd"
+      }
+    },
+    {
+      "id": "chuong-63",
+      "title": "Chương 63",
+      "pageCount": 29,
+      "totalBytes": 36789504,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-63",
+          "revision": 1,
+          "title": "Chương 63",
+          "numberLabel": "63",
+          "sortKey": 64,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 36789504
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38865338,
+        "sha256": "734b836cc3b0b5f687ec987cce5238336d68e9eb6059788fdbf8c5204ca9415d"
+      }
+    },
+    {
+      "id": "chuong-64",
+      "title": "Chương 64",
+      "pageCount": 30,
+      "totalBytes": 39448881,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-64",
+          "revision": 1,
+          "title": "Chương 64",
+          "numberLabel": "64",
+          "sortKey": 65,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 39448881
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 41288783,
+        "sha256": "7e50c6288f3febd9051eb040966ad4bfaf0597aed03a5dcc9f31a93092b0fea4"
+      }
+    },
+    {
+      "id": "chuong-65",
+      "title": "Chương 65",
+      "pageCount": 22,
+      "totalBytes": 27656470,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-65",
+          "revision": 1,
+          "title": "Chương 65",
+          "numberLabel": "65",
+          "sortKey": 66,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 27656470
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 29444641,
+        "sha256": "b1a1b267010f0e25b75f7dccedc29e19c1c7d453cf3152100ab6dc5f16ba0850"
+      }
+    },
+    {
+      "id": "chuong-66",
+      "title": "Chương 66",
+      "pageCount": 41,
+      "totalBytes": 53187654,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-66",
+          "revision": 1,
+          "title": "Chương 66",
+          "numberLabel": "66",
+          "sortKey": 67,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 41,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 41,
+            "totalBytes": 53187654
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 55975604,
+        "sha256": "8a00b7cbc2d14885d41cfedd691604f567c63f57681fd11647c9836acb2c35f8"
+      }
+    },
+    {
+      "id": "chuong-67",
+      "title": "Chương 67",
+      "pageCount": 32,
+      "totalBytes": 40103510,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-67",
+          "revision": 1,
+          "title": "Chương 67",
+          "numberLabel": "67",
+          "sortKey": 68,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 32,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 32,
+            "totalBytes": 40103510
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 42621010,
+        "sha256": "20e70527963d4471bd0effef2684df86f22db7436112b093fee1ac4e52b77cfa"
+      }
+    },
+    {
+      "id": "chuong-68",
+      "title": "Chương 68",
+      "pageCount": 19,
+      "totalBytes": 24835374,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-68",
+          "revision": 1,
+          "title": "Chương 68",
+          "numberLabel": "68",
+          "sortKey": 69,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 19,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 19,
+            "totalBytes": 24835374
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 26360052,
+        "sha256": "7e4bf4545c01a5aab1136f23a57a4cd5731c773d93a3d230c8ab167458ac91c0"
+      }
+    },
+    {
+      "id": "chuong-69",
+      "title": "Chương 69",
+      "pageCount": 22,
+      "totalBytes": 27890291,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-69",
+          "revision": 1,
+          "title": "Chương 69",
+          "numberLabel": "69",
+          "sortKey": 70,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 27890291
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 29515054,
+        "sha256": "afb34c6e1696db92419cf202522158abe0db916ec9b3c380c2baef9aae8026e6"
+      }
+    },
+    {
+      "id": "chuong-70",
+      "title": "Chương 70",
+      "pageCount": 30,
+      "totalBytes": 37375168,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-70",
+          "revision": 1,
+          "title": "Chương 70",
+          "numberLabel": "70",
+          "sortKey": 71,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 37375168
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39491309,
+        "sha256": "c113f450b952759a36520d352f536d38d5c650469b70818c6755ac4b64297f64"
+      }
+    },
+    {
+      "id": "chuong-71",
+      "title": "Chương 71",
+      "pageCount": 29,
+      "totalBytes": 35107362,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-71",
+          "revision": 1,
+          "title": "Chương 71",
+          "numberLabel": "71",
+          "sortKey": 72,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 35107362
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37571314,
+        "sha256": "f38423842bb051a081a10f65f76750893c836b6cc907ecba68e0cab1ebd5b5aa"
+      }
+    },
+    {
+      "id": "chuong-72",
+      "title": "Chương 72",
+      "pageCount": 34,
+      "totalBytes": 42630894,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-72",
+          "revision": 1,
+          "title": "Chương 72",
+          "numberLabel": "72",
+          "sortKey": 73,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 42630894
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45325217,
+        "sha256": "0a321abe0ebebce9ad0f54410d9d4bf3585b67f6282e2056293609e23ed81b07"
+      }
+    },
+    {
+      "id": "chuong-73",
+      "title": "Chương 73",
+      "pageCount": 26,
+      "totalBytes": 35988107,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-73",
+          "revision": 1,
+          "title": "Chương 73",
+          "numberLabel": "73",
+          "sortKey": 74,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 26,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 26,
+            "totalBytes": 35988107
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37805107,
+        "sha256": "8f8ad2e4273051d4a1643ffd3f60b1230438b12b9652d7d2a882764521d539d8"
+      }
+    },
+    {
+      "id": "chuong-74",
+      "title": "Chương 74",
+      "pageCount": 35,
+      "totalBytes": 45930859,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-74",
+          "revision": 1,
+          "title": "Chương 74",
+          "numberLabel": "74",
+          "sortKey": 75,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 45930859
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 48297089,
+        "sha256": "c4815d395c0da919d0d51a9b63952d50a20b35bcc43a6bdfa2251ecf074b5704"
+      }
+    },
+    {
+      "id": "chuong-75",
+      "title": "Chương 75",
+      "pageCount": 28,
+      "totalBytes": 34418006,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-75",
+          "revision": 1,
+          "title": "Chương 75",
+          "numberLabel": "75",
+          "sortKey": 76,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 34418006
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 36672601,
+        "sha256": "feaa9093107c8ad7b681d4bcbaf2920c6fd1d0f2f52764d765821b1556c4fe56"
+      }
+    },
+    {
+      "id": "chuong-76",
+      "title": "Chương 76",
+      "pageCount": 25,
+      "totalBytes": 33182498,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-76",
+          "revision": 1,
+          "title": "Chương 76",
+          "numberLabel": "76",
+          "sortKey": 77,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 33182498
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 34827804,
+        "sha256": "1bb7652f03e38c4c733bb453021c884da427d9b6f996ede78e0214cda16a0de7"
+      }
+    },
+    {
+      "id": "chuong-77",
+      "title": "Chương 77",
+      "pageCount": 29,
+      "totalBytes": 37555929,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-77",
+          "revision": 1,
+          "title": "Chương 77",
+          "numberLabel": "77",
+          "sortKey": 78,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 37555929
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39663541,
+        "sha256": "5ee1ea504e975ab7109b748b16167442f4008e245e079fd5e2b34f41569cda54"
+      }
+    },
+    {
+      "id": "chuong-78",
+      "title": "Chương 78",
+      "pageCount": 30,
+      "totalBytes": 38093885,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-78",
+          "revision": 1,
+          "title": "Chương 78",
+          "numberLabel": "78",
+          "sortKey": 79,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 38093885
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 40450276,
+        "sha256": "ac1f35931869d2519c520dfb0e5ab54010fde86f0b9daabb07bb064d6489441a"
+      }
+    },
+    {
+      "id": "chuong-79",
+      "title": "Chương 79",
+      "pageCount": 29,
+      "totalBytes": 36400826,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-79",
+          "revision": 1,
+          "title": "Chương 79",
+          "numberLabel": "79",
+          "sortKey": 80,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 36400826
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38593891,
+        "sha256": "4f8a80173113c44f8810e633685c06e84c7baca355149486c14048e631ed03e6"
+      }
+    },
+    {
+      "id": "chuong-80",
+      "title": "Chương 80",
+      "pageCount": 32,
+      "totalBytes": 39945483,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-80",
+          "revision": 1,
+          "title": "Chương 80",
+          "numberLabel": "80",
+          "sortKey": 81,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 32,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 32,
+            "totalBytes": 39945483
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 42585250,
+        "sha256": "e0581cbb79167f5eed1c666ff234c4afe4f27dcb4b5d60e39657fdad20d66d16"
+      }
+    },
+    {
+      "id": "chuong-81",
+      "title": "Chương 81",
+      "pageCount": 27,
+      "totalBytes": 34480816,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-81",
+          "revision": 1,
+          "title": "Chương 81",
+          "numberLabel": "81",
+          "sortKey": 82,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 34480816
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 36442318,
+        "sha256": "e6f9efc855c37a33712d84140ccb8eca9f6b9a7849d832eb0382b2a937e577d7"
+      }
+    },
+    {
+      "id": "chuong-82",
+      "title": "Chương 82",
+      "pageCount": 34,
+      "totalBytes": 44018170,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-82",
+          "revision": 1,
+          "title": "Chương 82",
+          "numberLabel": "82",
+          "sortKey": 83,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 44018170
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 46585189,
+        "sha256": "719f44958cdf53e81eda1d9a30352c3750b8b885d0a9198e779a0cc92f04054c"
+      }
+    },
+    {
+      "id": "chuong-83",
+      "title": "Chương 83",
+      "pageCount": 29,
+      "totalBytes": 38460738,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-83",
+          "revision": 1,
+          "title": "Chương 83",
+          "numberLabel": "83",
+          "sortKey": 84,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 38460738
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 40787754,
+        "sha256": "12348659f4ce97ba8e21edba066820c6c1202c4fc24bed2cede383cb35bb307b"
+      }
+    },
+    {
+      "id": "chuong-84",
+      "title": "Chương 84",
+      "pageCount": 26,
+      "totalBytes": 32207541,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-84",
+          "revision": 1,
+          "title": "Chương 84",
+          "numberLabel": "84",
+          "sortKey": 85,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 26,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 26,
+            "totalBytes": 32207541
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 34325858,
+        "sha256": "5e312524daf10e810b9006dd2722f4de97dd5d87bd4f2dedeaee6d8024c60117"
+      }
+    },
+    {
+      "id": "chuong-85",
+      "title": "Chương 85",
+      "pageCount": 23,
+      "totalBytes": 30290531,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-85",
+          "revision": 1,
+          "title": "Chương 85",
+          "numberLabel": "85",
+          "sortKey": 86,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 23,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 23,
+            "totalBytes": 30290531
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 32107230,
+        "sha256": "5424da772fd08631ced816c8f02f102f1e874dba984366077dafe394c691bfde"
+      }
+    },
+    {
+      "id": "chuong-86",
+      "title": "Chương 86",
+      "pageCount": 33,
+      "totalBytes": 46751569,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-86",
+          "revision": 1,
+          "title": "Chương 86",
+          "numberLabel": "86",
+          "sortKey": 87,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 46751569
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 48570700,
+        "sha256": "2d5f8e90eb2a3ca51d96025c837af93727320e091a4cb2079924031185071fb2"
+      }
+    },
+    {
+      "id": "chuong-87",
+      "title": "Chương 87",
+      "pageCount": 30,
+      "totalBytes": 41428470,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-87",
+          "revision": 1,
+          "title": "Chương 87",
+          "numberLabel": "87",
+          "sortKey": 88,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 41428470
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 43991079,
+        "sha256": "ec7d1f2dd47f257baf9cd09ae02c60d81174273780a38fa4c7409fbad49cb718"
+      }
+    },
+    {
+      "id": "chuong-88",
+      "title": "Chương 88",
+      "pageCount": 38,
+      "totalBytes": 49851494,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-88",
+          "revision": 1,
+          "title": "Chương 88",
+          "numberLabel": "88",
+          "sortKey": 89,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 38,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 38,
+            "totalBytes": 49851494
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 52776440,
+        "sha256": "26e15544ffbdf0c64a3925a0314e9cd250e7c359201fe035b7325da5450af194"
+      }
+    },
+    {
+      "id": "chuong-89",
+      "title": "Chương 89",
+      "pageCount": 17,
+      "totalBytes": 21433148,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-89",
+          "revision": 1,
+          "title": "Chương 89",
+          "numberLabel": "89",
+          "sortKey": 90,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 17,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 17,
+            "totalBytes": 21433148
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 22895507,
+        "sha256": "e49eadb1e2a3b4c7a6a05f94530ec2f37acbf65de5e5f617c6423d744d9c0178"
+      }
+    },
+    {
+      "id": "chuong-90",
+      "title": "Chương 90",
+      "pageCount": 30,
+      "totalBytes": 39014457,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-90",
+          "revision": 1,
+          "title": "Chương 90",
+          "numberLabel": "90",
+          "sortKey": 91,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 39014457
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 41616512,
+        "sha256": "d1896715b8dc47138ab17801799d95754eb6d3a5c4bcc7d177ea51e7f8f2b1f8"
+      }
+    },
+    {
+      "id": "chuong-91",
+      "title": "Chương 91",
+      "pageCount": 38,
+      "totalBytes": 55437232,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-91",
+          "revision": 1,
+          "title": "Chương 91",
+          "numberLabel": "91",
+          "sortKey": 92,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 38,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 38,
+            "totalBytes": 55437232
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 57678582,
+        "sha256": "eb7d53a166bdfd973a86cf91a15235d08f8332f6183006fd2a94fb1c47b34d21"
+      }
+    },
+    {
+      "id": "chuong-92",
+      "title": "Chương 92",
+      "pageCount": 21,
+      "totalBytes": 26204288,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-92",
+          "revision": 1,
+          "title": "Chương 92",
+          "numberLabel": "92",
+          "sortKey": 93,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 21,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 21,
+            "totalBytes": 26204288
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 27827284,
+        "sha256": "df3e21579564ca2c74b5b3bbbc6143c29d5ec45dfe5fb4ed8219d2f78a026e7d"
+      }
+    },
+    {
+      "id": "chuong-93",
+      "title": "Chương 93",
+      "pageCount": 27,
+      "totalBytes": 33231430,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-93",
+          "revision": 1,
+          "title": "Chương 93",
+          "numberLabel": "93",
+          "sortKey": 94,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 33231430
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 35619472,
+        "sha256": "38898725a01b4986261fa057f40267a56e75db09cfb95ba17f4c0d81fb458a12"
+      }
+    },
+    {
+      "id": "chuong-94",
+      "title": "Chương 94",
+      "pageCount": 34,
+      "totalBytes": 44917100,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-94",
+          "revision": 1,
+          "title": "Chương 94",
+          "numberLabel": "94",
+          "sortKey": 95,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 44917100
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 47379253,
+        "sha256": "a1e46b7e11db19e171669279444eef7da698baf4e21b9455167bad7441c72427"
+      }
+    },
+    {
+      "id": "chuong-95",
+      "title": "Chương 95",
+      "pageCount": 27,
+      "totalBytes": 34528912,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-95",
+          "revision": 1,
+          "title": "Chương 95",
+          "numberLabel": "95",
+          "sortKey": 96,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 34528912
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 36428903,
+        "sha256": "d84001a0c7e6f7503bf22d7f6333bd113aa59a5bdff7ee9848ab0c06c25f75c6"
+      }
+    },
+    {
+      "id": "chuong-96",
+      "title": "Chương 96",
+      "pageCount": 28,
+      "totalBytes": 37011633,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-96",
+          "revision": 1,
+          "title": "Chương 96",
+          "numberLabel": "96",
+          "sortKey": 97,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 37011633
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38530441,
+        "sha256": "3b0193a70a4c8c48c09d9d027c9a00411301668ecc1dbd383811dc30dd2a7c1b"
+      }
+    },
+    {
+      "id": "chuong-97",
+      "title": "Chương 97",
+      "pageCount": 29,
+      "totalBytes": 37210847,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-97",
+          "revision": 1,
+          "title": "Chương 97",
+          "numberLabel": "97",
+          "sortKey": 98,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 37210847
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39202023,
+        "sha256": "fccd45006064d8bc9ec47617aa784d4bd31a8d263b7ec5285df0ab804b29d5e8"
+      }
+    },
+    {
+      "id": "chuong-98",
+      "title": "Chương 98",
+      "pageCount": 34,
+      "totalBytes": 45768514,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-98",
+          "revision": 1,
+          "title": "Chương 98",
+          "numberLabel": "98",
+          "sortKey": 99,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 45768514
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 48633468,
+        "sha256": "7b0a26bbec59f5e12ecbf93aed001fe662a247ed0f9057be7d60104b95caee93"
+      }
+    },
+    {
+      "id": "chuong-99",
+      "title": "Chương 99",
+      "pageCount": 27,
+      "totalBytes": 36971061,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-99",
+          "revision": 1,
+          "title": "Chương 99",
+          "numberLabel": "99",
+          "sortKey": 100,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 36971061
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39022149,
+        "sha256": "4b3f68b7a227f55a55e313aca991f5225ba1e24a2997bf70de1b3100e116ed75"
+      }
+    },
+    {
+      "id": "chuong-100",
+      "title": "Chương 100",
+      "pageCount": 28,
+      "totalBytes": 37230125,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-100",
+          "revision": 1,
+          "title": "Chương 100",
+          "numberLabel": "100",
+          "sortKey": 101,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 37230125
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39704742,
+        "sha256": "44f4b7b4fec0d319b3c85b9dfd52145fdaa8127a875d67ed991a124c587619f4"
+      }
+    },
+    {
+      "id": "chuong-101",
+      "title": "Chương 101",
+      "pageCount": 29,
+      "totalBytes": 39484492,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-101",
+          "revision": 1,
+          "title": "Chương 101",
+          "numberLabel": "101",
+          "sortKey": 102,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 39484492
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 41482618,
+        "sha256": "8650320d6161a456ed57d8978ca45aef375df177755b4aa95900a70b77c2e3c0"
+      }
+    },
+    {
+      "id": "chuong-102",
+      "title": "Chương 102",
+      "pageCount": 30,
+      "totalBytes": 41645261,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-102",
+          "revision": 1,
+          "title": "Chương 102",
+          "numberLabel": "102",
+          "sortKey": 103,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 41645261
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 43373721,
+        "sha256": "45be1c3c261bd8dc9f0aed94c9d36c896c3a0df63f89708fc68803f0250c5267"
+      }
+    },
+    {
+      "id": "chuong-103",
+      "title": "Chương 103",
+      "pageCount": 35,
+      "totalBytes": 48533609,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-103",
+          "revision": 1,
+          "title": "Chương 103",
+          "numberLabel": "103",
+          "sortKey": 104,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 48533609
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 50966647,
+        "sha256": "3f5d00b0157125cde4167e8eb3aa4892db35339c0261c0358078c9a689c12e58"
+      }
+    },
+    {
+      "id": "chuong-104",
+      "title": "Chương 104",
+      "pageCount": 28,
+      "totalBytes": 35113435,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-104",
+          "revision": 1,
+          "title": "Chương 104",
+          "numberLabel": "104",
+          "sortKey": 105,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 35113435
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37356173,
+        "sha256": "ba0f41488e4fb54a70bd17b9c081abcc488ae2c5a936953293f208744f5bad9b"
+      }
+    },
+    {
+      "id": "chuong-105",
+      "title": "Chương 105",
+      "pageCount": 25,
+      "totalBytes": 31629263,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-105",
+          "revision": 1,
+          "title": "Chương 105",
+          "numberLabel": "105",
+          "sortKey": 106,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 31629263
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 33719393,
+        "sha256": "992d48c921452b6edc46a6d44c672708f01a3dea11910be9907f628e3236e727"
+      }
+    },
+    {
+      "id": "chuong-106",
+      "title": "Chương 106",
+      "pageCount": 32,
+      "totalBytes": 45398960,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-106",
+          "revision": 1,
+          "title": "Chương 106",
+          "numberLabel": "106",
+          "sortKey": 107,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 32,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 32,
+            "totalBytes": 45398960
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 48267612,
+        "sha256": "e56d099cb8c552ed50d4e861c5b73047fd5ac3812f2a5583b2ea8d03c61a3a79"
+      }
+    },
+    {
+      "id": "chuong-107",
+      "title": "Chương 107",
+      "pageCount": 30,
+      "totalBytes": 39953664,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-107",
+          "revision": 1,
+          "title": "Chương 107",
+          "numberLabel": "107",
+          "sortKey": 108,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 39953664
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 41975450,
+        "sha256": "7e36fd39b068099e09753859582182f6513d3ebb7d39bb5e740438a11020d4a8"
+      }
+    },
+    {
+      "id": "chuong-108",
+      "title": "Chương 108",
+      "pageCount": 35,
+      "totalBytes": 47332538,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-108",
+          "revision": 1,
+          "title": "Chương 108",
+          "numberLabel": "108",
+          "sortKey": 109,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 47332538
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 50193772,
+        "sha256": "5a4d447bc20cd98a2daa619eec7c4ca3f9a82c1f6adbc9af5bcfd381b2c91fba"
+      }
+    },
+    {
+      "id": "chuong-109",
+      "title": "Chương 109",
+      "pageCount": 19,
+      "totalBytes": 24531219,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-109",
+          "revision": 1,
+          "title": "Chương 109",
+          "numberLabel": "109",
+          "sortKey": 110,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 19,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 19,
+            "totalBytes": 24531219
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 26021739,
+        "sha256": "3472932c60bb08855009d11a4fdfd7f7748a5ca29519dcf108ec01d3b20bb7eb"
+      }
+    },
+    {
+      "id": "chuong-110",
+      "title": "Chương 110",
+      "pageCount": 27,
+      "totalBytes": 36337195,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-110",
+          "revision": 1,
+          "title": "Chương 110",
+          "numberLabel": "110",
+          "sortKey": 111,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 36337195
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38006414,
+        "sha256": "a0a1dc1173b6bc954f37dedb01a4da7b0a8c909764c711c149da02c282efeebf"
+      }
+    },
+    {
+      "id": "chuong-111",
+      "title": "Chương 111",
+      "pageCount": 31,
+      "totalBytes": 41748602,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-111",
+          "revision": 1,
+          "title": "Chương 111",
+          "numberLabel": "111",
+          "sortKey": 112,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 31,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 31,
+            "totalBytes": 41748602
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 43731701,
+        "sha256": "62beae63b6f4649611eebbcaa8a6e36fbcce8d3433615f3c6091643873887ead"
+      }
+    },
+    {
+      "id": "chuong-112",
+      "title": "Chương 112",
+      "pageCount": 37,
+      "totalBytes": 49513678,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-112",
+          "revision": 1,
+          "title": "Chương 112",
+          "numberLabel": "112",
+          "sortKey": 113,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 37,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 37,
+            "totalBytes": 49513678
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 52192852,
+        "sha256": "3ca062ff1c5a4197d2e53883633319edeb09a7037474bb7935261708f3e286ef"
+      }
+    },
+    {
+      "id": "chuong-113",
+      "title": "Chương 113",
+      "pageCount": 23,
+      "totalBytes": 29510993,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-113",
+          "revision": 1,
+          "title": "Chương 113",
+          "numberLabel": "113",
+          "sortKey": 114,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 23,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 23,
+            "totalBytes": 29510993
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 31433514,
+        "sha256": "7697610410aeb7522c70966898482d0e9fce0289680fa5e330520401c8d7c199"
+      }
+    },
+    {
+      "id": "chuong-114",
+      "title": "Chương 114",
+      "pageCount": 23,
+      "totalBytes": 30477598,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-114",
+          "revision": 1,
+          "title": "Chương 114",
+          "numberLabel": "114",
+          "sortKey": 115,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 23,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 23,
+            "totalBytes": 30477598
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 32386966,
+        "sha256": "f399ac0a0755ec17c5c1a622adb678544b238eb88c80e4e2a8403525e9a2898e"
+      }
+    },
+    {
+      "id": "chuong-115",
+      "title": "Chương 115",
+      "pageCount": 21,
+      "totalBytes": 27470679,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-115",
+          "revision": 1,
+          "title": "Chương 115",
+          "numberLabel": "115",
+          "sortKey": 116,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 21,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 21,
+            "totalBytes": 27470679
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 29254669,
+        "sha256": "f5289040450a0349329d778b9476f70a549357fa04bb5415eaf5e4dbed6112ef"
+      }
+    },
+    {
+      "id": "chuong-116",
+      "title": "Chương 116",
+      "pageCount": 37,
+      "totalBytes": 49408446,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-116",
+          "revision": 1,
+          "title": "Chương 116",
+          "numberLabel": "116",
+          "sortKey": 117,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 37,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 37,
+            "totalBytes": 49408446
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 51783528,
+        "sha256": "4dade19efedc4e4bddb32526dfdfd36d1a70598016e6daf9d41c66400e8666ba"
+      }
+    },
+    {
+      "id": "chuong-117",
+      "title": "Chương 117",
+      "pageCount": 37,
+      "totalBytes": 49561285,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-117",
+          "revision": 1,
+          "title": "Chương 117",
+          "numberLabel": "117",
+          "sortKey": 118,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 37,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 37,
+            "totalBytes": 49561285
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 52044311,
+        "sha256": "10273d7feb23d3ee96d32f11f9f143fa8038b4c188df831aae92cb639eb791f2"
+      }
+    },
+    {
+      "id": "chuong-118",
+      "title": "Chương 118",
+      "pageCount": 32,
+      "totalBytes": 43608980,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-118",
+          "revision": 1,
+          "title": "Chương 118",
+          "numberLabel": "118",
+          "sortKey": 119,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 32,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 32,
+            "totalBytes": 43608980
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45752342,
+        "sha256": "bcada18a80f12b88d408ce4f2a5f9566399d16bd17c3292eedad236368e14baa"
+      }
+    },
+    {
+      "id": "chuong-119",
+      "title": "Chương 119",
+      "pageCount": 28,
+      "totalBytes": 36596822,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-119",
+          "revision": 1,
+          "title": "Chương 119",
+          "numberLabel": "119",
+          "sortKey": 120,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 36596822
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38852909,
+        "sha256": "cf779c85d2f5f08c922797d1c691b26a5cb94d557931d7e8db623ceea760b07f"
+      }
+    },
+    {
+      "id": "chuong-120",
+      "title": "Chương 120",
+      "pageCount": 33,
+      "totalBytes": 42374420,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-120",
+          "revision": 1,
+          "title": "Chương 120",
+          "numberLabel": "120",
+          "sortKey": 121,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 42374420
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 44910671,
+        "sha256": "4e193f8a829c4bf611175c6bb2061ae5720966d4a1d56a3daa53a1820e7a9f42"
+      }
+    },
+    {
+      "id": "chuong-121",
+      "title": "Chương 121",
+      "pageCount": 25,
+      "totalBytes": 32558804,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-121",
+          "revision": 1,
+          "title": "Chương 121",
+          "numberLabel": "121",
+          "sortKey": 122,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 32558804
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 33913627,
+        "sha256": "6fad6ef84461de9638a6b0ce1d99b1a4059f3d43978a9907017c2d3eb022b391"
+      }
+    },
+    {
+      "id": "chuong-122",
+      "title": "Chương 122",
+      "pageCount": 21,
+      "totalBytes": 27036923,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-122",
+          "revision": 1,
+          "title": "Chương 122",
+          "numberLabel": "122",
+          "sortKey": 123,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 21,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 21,
+            "totalBytes": 27036923
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 28626690,
+        "sha256": "2d08a06790d0fdc3c98b46632be4f370cafbc9ba04ee3484f7848ca526b3b2ce"
+      }
+    },
+    {
+      "id": "chuong-123",
+      "title": "Chương 123",
+      "pageCount": 35,
+      "totalBytes": 46106214,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-123",
+          "revision": 1,
+          "title": "Chương 123",
+          "numberLabel": "123",
+          "sortKey": 124,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 46106214
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 48844331,
+        "sha256": "a5e33255f1d9a72596aedca554e6206fee1fa26c9e89ec04b87f72e276a781a1"
+      }
+    },
+    {
+      "id": "chuong-124",
+      "title": "Chương 124",
+      "pageCount": 34,
+      "totalBytes": 44650075,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-124",
+          "revision": 1,
+          "title": "Chương 124",
+          "numberLabel": "124",
+          "sortKey": 125,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 44650075
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 46905773,
+        "sha256": "a795f93b88d50765cfbc836e61020dac3b8fb7f453adf07542e69530c86e42f6"
+      }
+    },
+    {
+      "id": "chuong-125",
+      "title": "Chương 125",
+      "pageCount": 26,
+      "totalBytes": 34897236,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-125",
+          "revision": 1,
+          "title": "Chương 125",
+          "numberLabel": "125",
+          "sortKey": 126,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 26,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 26,
+            "totalBytes": 34897236
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 36885779,
+        "sha256": "1c579e1b788954d1df9e2e4a4b6cd909514fbf81e30d299958db236088fe23a7"
+      }
+    },
+    {
+      "id": "chuong-126",
+      "title": "Chương 126",
+      "pageCount": 21,
+      "totalBytes": 27350852,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-126",
+          "revision": 1,
+          "title": "Chương 126",
+          "numberLabel": "126",
+          "sortKey": 127,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 21,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 21,
+            "totalBytes": 27350852
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 29019155,
+        "sha256": "518714abe420ae7a0034af370d5a4ec033fe2a34521ee4c09a5ae4e164dc6315"
+      }
+    },
+    {
+      "id": "chuong-127",
+      "title": "Chương 127",
+      "pageCount": 35,
+      "totalBytes": 51188141,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-127",
+          "revision": 1,
+          "title": "Chương 127",
+          "numberLabel": "127",
+          "sortKey": 128,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 51188141
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 52959351,
+        "sha256": "f1d05e50dbd1648546ec18c517c8d07a9b08d9cca24c946ebed6e259372c930b"
+      }
+    },
+    {
+      "id": "chuong-128",
+      "title": "Chương 128",
+      "pageCount": 34,
+      "totalBytes": 47643010,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-128",
+          "revision": 1,
+          "title": "Chương 128",
+          "numberLabel": "128",
+          "sortKey": 129,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 47643010
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 50057785,
+        "sha256": "0e0365a02cedf3f987bd1daac9206ad57dc984c4b54fcd0d90c7812613747ba2"
+      }
+    },
+    {
+      "id": "chuong-129",
+      "title": "Chương 129",
+      "pageCount": 28,
+      "totalBytes": 35732978,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-129",
+          "revision": 1,
+          "title": "Chương 129",
+          "numberLabel": "129",
+          "sortKey": 130,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 35732978
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37892045,
+        "sha256": "5ba6dd08c4ff88bf812e16c09175346a26130a9f9f488d50981565f534d92716"
+      }
+    },
+    {
+      "id": "chuong-130",
+      "title": "Chương 130",
+      "pageCount": 21,
+      "totalBytes": 26982233,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-130",
+          "revision": 1,
+          "title": "Chương 130",
+          "numberLabel": "130",
+          "sortKey": 131,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 21,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 21,
+            "totalBytes": 26982233
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 28485473,
+        "sha256": "519fe695dfd4c27be7c928dee84a4aa28a7fb688be9008da2aa986cde25c0062"
+      }
+    },
+    {
+      "id": "chuong-131",
+      "title": "Chương 131",
+      "pageCount": 35,
+      "totalBytes": 46079220,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-131",
+          "revision": 1,
+          "title": "Chương 131",
+          "numberLabel": "131",
+          "sortKey": 132,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 46079220
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 49385085,
+        "sha256": "62f023dffd0a072fa0fcc48128a3ad603370195e6e9fa6505848982c8d6a3e52"
+      }
+    },
+    {
+      "id": "chuong-132",
+      "title": "Chương 132",
+      "pageCount": 34,
+      "totalBytes": 43747751,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-132",
+          "revision": 1,
+          "title": "Chương 132",
+          "numberLabel": "132",
+          "sortKey": 133,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 43747751
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 46391302,
+        "sha256": "fe2488756f611bb5d0733b56a3f1b0e36402047081c4d5aec62ad2b51714ec7d"
+      }
+    },
+    {
+      "id": "chuong-133",
+      "title": "Chương 133",
+      "pageCount": 28,
+      "totalBytes": 35512567,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-133",
+          "revision": 1,
+          "title": "Chương 133",
+          "numberLabel": "133",
+          "sortKey": 134,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 35512567
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37586312,
+        "sha256": "861f06ee0bc7c49a5ebdd4aeb49b09972033af468d28932a98c74e025197e0b8"
+      }
+    },
+    {
+      "id": "chuong-134",
+      "title": "Chương 134",
+      "pageCount": 21,
+      "totalBytes": 28219759,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-134",
+          "revision": 1,
+          "title": "Chương 134",
+          "numberLabel": "134",
+          "sortKey": 135,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 21,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 21,
+            "totalBytes": 28219759
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 29329494,
+        "sha256": "c455802ac2e294beb878b3200227dba3a6cb1751f7fe68f28219cc045a0997fb"
+      }
+    },
+    {
+      "id": "chuong-135",
+      "title": "Chương 135",
+      "pageCount": 35,
+      "totalBytes": 48439416,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-135",
+          "revision": 1,
+          "title": "Chương 135",
+          "numberLabel": "135",
+          "sortKey": 136,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 48439416
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 50403955,
+        "sha256": "ad4a12521dfb43a4ebacc365dfcf71118d814b2455f0f377407a042f6df4dec0"
+      }
+    },
+    {
+      "id": "chuong-136",
+      "title": "Chương 136",
+      "pageCount": 34,
+      "totalBytes": 47080131,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-136",
+          "revision": 1,
+          "title": "Chương 136",
+          "numberLabel": "136",
+          "sortKey": 137,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 47080131
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 48573136,
+        "sha256": "f49d89bc5acef1b541f533d59c14c654db579e6d4b0d4c502b708799469b2ae1"
+      }
+    },
+    {
+      "id": "chuong-137",
+      "title": "Chương 137",
+      "pageCount": 28,
+      "totalBytes": 42191231,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-137",
+          "revision": 1,
+          "title": "Chương 137",
+          "numberLabel": "137",
+          "sortKey": 138,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 42191231
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 43031727,
+        "sha256": "ab3cc24a4000234f8f12d0407844a075dac7eae05183b9116df374323b2c520a"
+      }
+    },
+    {
+      "id": "chuong-138",
+      "title": "Chương 138",
+      "pageCount": 30,
+      "totalBytes": 43805574,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-138",
+          "revision": 1,
+          "title": "Chương 138",
+          "numberLabel": "138",
+          "sortKey": 139,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 43805574
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45603613,
+        "sha256": "9490d6520365edf14a0f3addf40b088e7a73a168bb94241707ab12bee483b4ea"
+      }
+    },
+    {
+      "id": "chuong-139",
+      "title": "Chương 139",
+      "pageCount": 32,
+      "totalBytes": 48772578,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-139",
+          "revision": 1,
+          "title": "Chương 139",
+          "numberLabel": "139",
+          "sortKey": 140,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 32,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 32,
+            "totalBytes": 48772578
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 50465360,
+        "sha256": "607883b9af0e8719be5d3941a476938b9daa85f684eb58bbcf552730d9cccfbe"
+      }
+    },
+    {
+      "id": "chuong-140",
+      "title": "Chương 140",
+      "pageCount": 27,
+      "totalBytes": 38734845,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-140",
+          "revision": 1,
+          "title": "Chương 140",
+          "numberLabel": "140",
+          "sortKey": 141,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 38734845
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39879775,
+        "sha256": "b891c8034b618895b5a9efc3f9baaabac767b92bdd24ea8279111cfb9d4ac9a1"
+      }
+    },
+    {
+      "id": "chuong-141",
+      "title": "Chương 141",
+      "pageCount": 29,
+      "totalBytes": 35864027,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-141",
+          "revision": 1,
+          "title": "Chương 141",
+          "numberLabel": "141",
+          "sortKey": 142,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 35864027
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37209188,
+        "sha256": "594b04f164b15840b4d6860a9111acb67ea9b46de35e0cf1f0cec04888455270"
+      }
+    },
+    {
+      "id": "chuong-142",
+      "title": "Chương 142",
+      "pageCount": 31,
+      "totalBytes": 40732205,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-142",
+          "revision": 1,
+          "title": "Chương 142",
+          "numberLabel": "142",
+          "sortKey": 143,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 31,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 31,
+            "totalBytes": 40732205
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 43350192,
+        "sha256": "5d72c7f2291b45cee4d46ef7868597d2f12622adea0d57eabfd3301ec2d66b0c"
+      }
+    },
+    {
+      "id": "chuong-143",
+      "title": "Chương 143",
+      "pageCount": 33,
+      "totalBytes": 42895651,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-143",
+          "revision": 1,
+          "title": "Chương 143",
+          "numberLabel": "143",
+          "sortKey": 144,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 42895651
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 45285921,
+        "sha256": "d6bfa13ef6f574b6b87f92183b61a32993251db863449dc6171b6586d861f7e8"
+      }
+    },
+    {
+      "id": "chuong-144",
+      "title": "Chương 144",
+      "pageCount": 34,
+      "totalBytes": 44314900,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-144",
+          "revision": 1,
+          "title": "Chương 144",
+          "numberLabel": "144",
+          "sortKey": 145,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 34,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 34,
+            "totalBytes": 44314900
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 46878427,
+        "sha256": "8df7a3c36f157a6219bc7361e6dbc47d9755ec977382eb74e4019e4821ad66e9"
+      }
+    },
+    {
+      "id": "chuong-145",
+      "title": "Chương 145",
+      "pageCount": 21,
+      "totalBytes": 26983633,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-145",
+          "revision": 1,
+          "title": "Chương 145",
+          "numberLabel": "145",
+          "sortKey": 146,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 21,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 21,
+            "totalBytes": 26983633
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 28695957,
+        "sha256": "4eb17eba65172e0b862b270a835881a6ba504f4050def5819ab9332ed68d36fa"
+      }
+    },
+    {
+      "id": "chuong-146",
+      "title": "Chương 146",
+      "pageCount": 33,
+      "totalBytes": 45835731,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-146",
+          "revision": 1,
+          "title": "Chương 146",
+          "numberLabel": "146",
+          "sortKey": 147,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 45835731
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 47237575,
+        "sha256": "3613f1e7ac8263814bfba45a109351bddae871c780fdaafa5f8651f8128ef479"
+      }
+    },
+    {
+      "id": "chuong-147",
+      "title": "Chương 147",
+      "pageCount": 28,
+      "totalBytes": 37445863,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-147",
+          "revision": 1,
+          "title": "Chương 147",
+          "numberLabel": "147",
+          "sortKey": 148,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 28,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 28,
+            "totalBytes": 37445863
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39028672,
+        "sha256": "bfda5cbe12c2c0fbb9daddb67f1354a077ce0bb470a9a35d6590e7ed91f97d8a"
+      }
+    },
+    {
+      "id": "chuong-148",
+      "title": "Chương 148",
+      "pageCount": 27,
+      "totalBytes": 35362100,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-148",
+          "revision": 1,
+          "title": "Chương 148",
+          "numberLabel": "148",
+          "sortKey": 149,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 27,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 27,
+            "totalBytes": 35362100
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 37401312,
+        "sha256": "3b4c51fddbbf4ec459982a9c13ea463134d4d892b1d020093ee23134773b06f7"
+      }
+    },
+    {
+      "id": "chuong-149",
+      "title": "Chương 149",
+      "pageCount": 30,
+      "totalBytes": 39756175,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-149",
+          "revision": 1,
+          "title": "Chương 149",
+          "numberLabel": "149",
+          "sortKey": 150,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 39756175
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 41759319,
+        "sha256": "812aec8bd5b72ac1dd2f8cf39401ff110e0c49d888a15a315e99a165a5cd5270"
+      }
+    },
+    {
+      "id": "chuong-150",
+      "title": "Chương 150",
+      "pageCount": 36,
+      "totalBytes": 46995460,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-150",
+          "revision": 1,
+          "title": "Chương 150",
+          "numberLabel": "150",
+          "sortKey": 151,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 36,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 36,
+            "totalBytes": 46995460
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 48606972,
+        "sha256": "1a3c8e2616774d58ac4e276b83aa3911461b2f37028189f226300f505ab4c848"
+      }
+    },
+    {
+      "id": "chuong-151",
+      "title": "Chương 151",
+      "pageCount": 37,
+      "totalBytes": 48385018,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-151",
+          "revision": 1,
+          "title": "Chương 151",
+          "numberLabel": "151",
+          "sortKey": 152,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 37,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 37,
+            "totalBytes": 48385018
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 51098105,
+        "sha256": "ff656a04ad6100a93cb06b8f51de94952cc73f230612a63c76409de3a66bc93c"
+      }
+    },
+    {
+      "id": "chuong-152",
+      "title": "Chương 152",
+      "pageCount": 25,
+      "totalBytes": 33000908,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-152",
+          "revision": 1,
+          "title": "Chương 152",
+          "numberLabel": "152",
+          "sortKey": 153,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 33000908
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 34693905,
+        "sha256": "8770d4b3405a9f3d4e787706d3ffb3b1243aa7da54c24bb78e3191de767751ae"
+      }
+    },
+    {
+      "id": "chuong-153",
+      "title": "Chương 153",
+      "pageCount": 22,
+      "totalBytes": 27713152,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-153",
+          "revision": 1,
+          "title": "Chương 153",
+          "numberLabel": "153",
+          "sortKey": 154,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 22,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 22,
+            "totalBytes": 27713152
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 29270602,
+        "sha256": "9119a3fcdcfcc675d2819bafda807739f8eede48050fcc5a398a69d61089f8ac"
+      }
+    },
+    {
+      "id": "chuong-154",
+      "title": "Chương 154",
+      "pageCount": 39,
+      "totalBytes": 52161444,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-154",
+          "revision": 1,
+          "title": "Chương 154",
+          "numberLabel": "154",
+          "sortKey": 155,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 39,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 39,
+            "totalBytes": 52161444
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 54666529,
+        "sha256": "c398c97c1f683dda3ccd35d94663bd68ad23073a1ab4597794317c7e7b3e73df"
+      }
+    },
+    {
+      "id": "chuong-155",
+      "title": "Chương 155",
+      "pageCount": 29,
+      "totalBytes": 36924801,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-155",
+          "revision": 1,
+          "title": "Chương 155",
+          "numberLabel": "155",
+          "sortKey": 156,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 36924801
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 38749825,
+        "sha256": "e4fa68bf0e04646d841ff89aae58bc7e71681e3bdce6040d76c9b549843df975"
+      }
+    },
+    {
+      "id": "chuong-156",
+      "title": "Chương 156",
+      "pageCount": 24,
+      "totalBytes": 31063959,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-156",
+          "revision": 1,
+          "title": "Chương 156",
+          "numberLabel": "156",
+          "sortKey": 157,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 24,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 24,
+            "totalBytes": 31063959
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 32535606,
+        "sha256": "2dd0b3b9348171e53c0661bde12c7d290a946e410b19a3310273ab874ab74241"
+      }
+    },
+    {
+      "id": "chuong-157",
+      "title": "Chương 157",
+      "pageCount": 26,
+      "totalBytes": 32498949,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-157",
+          "revision": 1,
+          "title": "Chương 157",
+          "numberLabel": "157",
+          "sortKey": 158,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 26,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 26,
+            "totalBytes": 32498949
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 34297598,
+        "sha256": "bc8c6e4aa9dd060cefbce214c60ee9b64d7174f8563a9d5d6687ea1b58bbaef5"
+      }
+    },
+    {
+      "id": "chuong-158",
+      "title": "Chương 158",
+      "pageCount": 39,
+      "totalBytes": 50808274,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-158",
+          "revision": 1,
+          "title": "Chương 158",
+          "numberLabel": "158",
+          "sortKey": 159,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 39,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 39,
+            "totalBytes": 50808274
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 53928311,
+        "sha256": "41e86ba77ef30890868b2cbbaafed4d9ba18ddee1d127ac640438afcb781ea96"
+      }
+    },
+    {
+      "id": "chuong-159",
+      "title": "Chương 159",
+      "pageCount": 41,
+      "totalBytes": 56663690,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-159",
+          "revision": 1,
+          "title": "Chương 159",
+          "numberLabel": "159",
+          "sortKey": 160,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 41,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 41,
+            "totalBytes": 56663690
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 59847226,
+        "sha256": "01b628d7c23931a1fa6c7be86617cf9c5547d22d8194498ebabdbd2ddaf9e69e"
+      }
+    },
+    {
+      "id": "chuong-160",
+      "title": "Chương 160",
+      "pageCount": 25,
+      "totalBytes": 30661598,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-160",
+          "revision": 1,
+          "title": "Chương 160",
+          "numberLabel": "160",
+          "sortKey": 161,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 30661598
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 32639681,
+        "sha256": "fa9aaf05633291a82f036b0509c961c9f8705a67654b79bc912b6b42ddd7e0d9"
+      }
+    },
+    {
+      "id": "chuong-161",
+      "title": "Chương 161",
+      "pageCount": 14,
+      "totalBytes": 17408349,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-161",
+          "revision": 1,
+          "title": "Chương 161",
+          "numberLabel": "161",
+          "sortKey": 162,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 14,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 14,
+            "totalBytes": 17408349
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 18481138,
+        "sha256": "2da1e42a5950b7a3efcf2585c7ee9273d5df1f9c21f1a1de1ea4b551db4a6799"
+      }
+    },
+    {
+      "id": "chuong-162",
+      "title": "Chương 162",
+      "pageCount": 24,
+      "totalBytes": 31334504,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-162",
+          "revision": 1,
+          "title": "Chương 162",
+          "numberLabel": "162",
+          "sortKey": 163,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 24,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 24,
+            "totalBytes": 31334504
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 33271799,
+        "sha256": "8005ee6f352d258ecdc6f801837d30a6b798160c2df01e24ebc0cec6fb3febac"
+      }
+    },
+    {
+      "id": "chuong-163",
+      "title": "Chương 163",
+      "pageCount": 29,
+      "totalBytes": 39202091,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-163",
+          "revision": 1,
+          "title": "Chương 163",
+          "numberLabel": "163",
+          "sortKey": 164,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 39202091
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 40967999,
+        "sha256": "02d1d9bd2073984ba70d25372a95d2be96e615796013235bb507f190538d918b"
+      }
+    },
+    {
+      "id": "chuong-164",
+      "title": "Chương 164",
+      "pageCount": 35,
+      "totalBytes": 46810892,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-164",
+          "revision": 1,
+          "title": "Chương 164",
+          "numberLabel": "164",
+          "sortKey": 165,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 35,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 35,
+            "totalBytes": 46810892
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 49756129,
+        "sha256": "61d8191ff6c653029f6226c6033d0012f9838988aaa28510fd3e99f69810a2cf"
+      }
+    },
+    {
+      "id": "chuong-165",
+      "title": "Chương 165",
+      "pageCount": 30,
+      "totalBytes": 36969602,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-165",
+          "revision": 1,
+          "title": "Chương 165",
+          "numberLabel": "165",
+          "sortKey": 166,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 30,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 30,
+            "totalBytes": 36969602
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39460397,
+        "sha256": "0b7baafb983b0cf69a213ca15b62102db1dbac3c014d3d1dbcf17dae545fb0a3"
+      }
+    },
+    {
+      "id": "chuong-166",
+      "title": "Chương 166",
+      "pageCount": 31,
+      "totalBytes": 40809443,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-166",
+          "revision": 1,
+          "title": "Chương 166",
+          "numberLabel": "166",
+          "sortKey": 167,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 31,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 31,
+            "totalBytes": 40809443
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 42487262,
+        "sha256": "34c1bf734aca5e74c80cd622a45a989c096b45bdf540c7d753ff814d7c379bbe"
+      }
+    },
+    {
+      "id": "chuong-167",
+      "title": "Chương 167",
+      "pageCount": 33,
+      "totalBytes": 45005771,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-167",
+          "revision": 1,
+          "title": "Chương 167",
+          "numberLabel": "167",
+          "sortKey": 168,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 33,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 33,
+            "totalBytes": 45005771
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 46938288,
+        "sha256": "a30ed06c81b7ecefce066b3a06833d02ee8131342f6aa505dcb85998d294c12d"
+      }
+    },
+    {
+      "id": "chuong-168",
+      "title": "Chương 168",
+      "pageCount": 29,
+      "totalBytes": 39093776,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-168",
+          "revision": 1,
+          "title": "Chương 168",
+          "numberLabel": "168",
+          "sortKey": 169,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 39093776
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 40859510,
+        "sha256": "71bdaffda74ba54670e7b0586a573104ba5406b2fbc8dd3db64599d43834b000"
+      }
+    },
+    {
+      "id": "chuong-169",
+      "title": "Chương 169",
+      "pageCount": 25,
+      "totalBytes": 31720721,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-169",
+          "revision": 1,
+          "title": "Chương 169",
+          "numberLabel": "169",
+          "sortKey": 170,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 25,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 25,
+            "totalBytes": 31720721
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 33740059,
+        "sha256": "bfb3c33308bef53f73fbadc0902f0e15ade40732886d6614da89725f07c6f339"
+      }
+    },
+    {
+      "id": "chuong-170",
+      "title": "Chương 170",
+      "pageCount": 29,
+      "totalBytes": 39692590,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-170",
+          "revision": 1,
+          "title": "Chương 170",
+          "numberLabel": "170",
+          "sortKey": 171,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 29,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 29,
+            "totalBytes": 39692590
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 42041212,
+        "sha256": "508725ce754ee7bc68e97910704f4bf2ee5e6029921d83fef51af89c35e056b0"
+      }
+    },
+    {
+      "id": "chuong-171",
+      "title": "Chương 171",
+      "pageCount": 42,
+      "totalBytes": 57790866,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-171",
+          "revision": 1,
+          "title": "Chương 171",
+          "numberLabel": "171",
+          "sortKey": 172,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 42,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 42,
+            "totalBytes": 57790866
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 61188465,
+        "sha256": "75098140856a7a9aff9d3c8232dc144fbb6d5d32ebf66e52c098bcede87949a0"
+      }
+    },
+    {
+      "id": "chuong-172",
+      "title": "Chương 172",
+      "pageCount": 24,
+      "totalBytes": 33838094,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-172",
+          "revision": 1,
+          "title": "Chương 172",
+          "numberLabel": "172",
+          "sortKey": 173,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 24,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 24,
+            "totalBytes": 33838094
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 35808675,
+        "sha256": "949a954bde5574320f2143e3ece25cbb07c35968d655b681f702ec67b490eb41"
+      }
+    },
+    {
+      "id": "chuong-173",
+      "title": "Chương 173",
+      "pageCount": 26,
+      "totalBytes": 34288816,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-2208-chuong-173",
+          "revision": 1,
+          "title": "Chương 173",
+          "numberLabel": "173",
+          "sortKey": 174,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 26,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 26,
+            "totalBytes": 34288816
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 36726067,
+        "sha256": "aaea793bf71626ddb958c19c7d9d54c66d7b989923b650dd95322b4457ecef47"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-16T18:31:06.121Z",
+  "allAvailableDownloaded": true,
+  "metadataChapterCount": 174,
+  "blockedChapterCount": 0,
+  "blockedChapters": [],
+  "finalizedAt": "2026-12-16T18:58:53.978Z"
+}

@@ -1,0 +1,20 @@
+{
+  "order": 1,
+  "file": "cover.png",
+  "sha256": "ac10a33aeb285dbf4f39aebdec37ac4ee766976a3f9a85470e8d45fa4c1fb25e",
+  "bytes": 2162999,
+  "mime": "image/png",
+  "width": 1536,
+  "height": 2172,
+  "sourceUrl": "https://drive.google.com/file/d/1hFyv-vv8f9WqUsI9lc2OprDfxP2w7n3c/preview#page=1",
+  "processing": {
+    "tool": "pdftoppm",
+    "mode": "render-png",
+    "dpi": 144,
+    "pdfSha256": "b7fb6cf7dc3f220dd06f29d10c24e47a92c909d40e781cbe113b11280b137423",
+    "page": 1
+  },
+  "assetKey": "pages/ac10a33aeb285dbf4f39aebdec37ac4ee766976a3f9a85470e8d45fa4c1fb25e.png",
+  "kind": "first-page-cover",
+  "sourcePage": "chuong-1/001.png"
+}
