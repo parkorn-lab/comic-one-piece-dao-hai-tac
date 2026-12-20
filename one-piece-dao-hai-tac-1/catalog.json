@@ -1,0 +1,42 @@
+{
+  "url": "https://truyentuoitho.com/manga/one-piece-dao-hai-tac-1/",
+  "title": "One Piece Đảo hải tặc",
+  "postId": "5234",
+  "chapters": [
+    {
+      "title": "Tập 1",
+      "url": "https://truyentuoitho.com/manga/one-piece-dao-hai-tac-1/tap-1/",
+      "id": "tap-1",
+      "sortKey": 1,
+      "numberLabel": "1",
+      "sourceOrder": 2
+    },
+    {
+      "title": "Tập 2",
+      "url": "https://truyentuoitho.com/manga/one-piece-dao-hai-tac-1/tap-2/",
+      "id": "tap-2",
+      "sortKey": 2,
+      "numberLabel": "2",
+      "sourceOrder": 1
+    },
+    {
+      "title": "Tập 3",
+      "url": "https://truyentuoitho.com/manga/one-piece-dao-hai-tac-1/tap-3/",
+      "id": "tap-3",
+      "sortKey": 3,
+      "numberLabel": "3",
+      "sourceOrder": 0
+    }
+  ],
+  "description": "One Piece Đảo hải tặc là bộ manga phiêu lưu đình đám của tác giả Oda Eiichiro. Monkey D. Luffy, cậu bé có cơ thể co giãn như cao su sau khi ăn trái ác quỷ, ra khơi với ước mơ trở thành Vua Hải Tặc và tìm kho báu One Piece. Trên đường đi, cậu tập hợp băng hải tặc Mũ Rơm cùng những người bạn đầy cá tính.\n\nTình bạn, ước mơ và những chuyến phiêu lưu không hồi kết khiến Đảo hải tặc trở thành ký ức của bao thế hệ. Giương buồm cùng Luffy bằng cách đọc truyện online tại Truyện Tuổi Thơ.",
+  "author": null,
+  "genres": [
+    "Adventure",
+    "Anime",
+    "Live action"
+  ],
+  "cover": "https://truyentuoitho.com/wp-content/uploads/2025/02/1_cd3e91d598a942589a0c7cc6fde58b0b_5a7b3e5e12e54693b540607f7a3d6638_master-193x278.webp",
+  "canonical": "https://truyentuoitho.com/manga/one-piece-dao-hai-tac-1/",
+  "requestedUrl": "https://truyentuoitho.com/manga/one-piece-dao-hai-tac-1/",
+  "collectedAt": "2026-12-16T16:57:23.472Z"
+}
