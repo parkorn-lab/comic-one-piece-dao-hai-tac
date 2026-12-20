@@ -1,0 +1,113 @@
+{
+  "seriesId": "truyentuoitho-5234",
+  "title": "One Piece Đảo hải tặc",
+  "sourceUrl": "https://truyentuoitho.com/manga/one-piece-dao-hai-tac-1/",
+  "complete": true,
+  "chapterCount": 3,
+  "expectedChapters": 3,
+  "dbChapterCount": 3,
+  "pageCount": 559,
+  "totalBytes": 112141817,
+  "pdfBytes": 112403860,
+  "chapters": [
+    {
+      "id": "tap-1",
+      "title": "Tập 1",
+      "pageCount": 197,
+      "totalBytes": 39718041,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-5234-tap-1",
+          "revision": 1,
+          "title": "Tập 1",
+          "numberLabel": "1",
+          "sortKey": 1,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 197,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 5 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 197,
+            "totalBytes": 39718041
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 39825055,
+        "sha256": "48b9942b048106e579cc6ae688349f67112aa119503d08da3a5546eddac13c6d"
+      }
+    },
+    {
+      "id": "tap-2",
+      "title": "Tập 2",
+      "pageCount": 178,
+      "totalBytes": 36452724,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-5234-tap-2",
+          "revision": 1,
+          "title": "Tập 2",
+          "numberLabel": "2",
+          "sortKey": 2,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 178,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 4 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 178,
+            "totalBytes": 36452724
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 36534947,
+        "sha256": "b33df29e28fb7e881dd00b4035bbf1a989dd4d484c6cebe35c6bf96301155776"
+      }
+    },
+    {
+      "id": "tap-3",
+      "title": "Tập 3",
+      "pageCount": 184,
+      "totalBytes": 35971052,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-5234-tap-3",
+          "revision": 1,
+          "title": "Tập 3",
+          "numberLabel": "3",
+          "sortKey": 3,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 184,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 5 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 184,
+            "totalBytes": 35971052
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 36043858,
+        "sha256": "2cbc717c85478da319a23fecac4a22c85f1b638d17e96759744677537ceaad68"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-16T17:05:33.503Z",
+  "allAvailableDownloaded": true,
+  "metadataChapterCount": 3,
+  "blockedChapterCount": 0,
+  "blockedChapters": [],
+  "finalizedAt": "2026-12-16T18:58:38.925Z"
+}

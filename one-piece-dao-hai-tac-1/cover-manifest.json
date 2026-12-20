@@ -1,0 +1,19 @@
+{
+  "order": 1,
+  "file": "cover.jpg",
+  "sha256": "175d385db3f70c559a500a3ceef89588f6dcbffcfc42c4988a67b9f6f8c7ffb6",
+  "bytes": 1129204,
+  "mime": "image/jpeg",
+  "width": 2564,
+  "height": 1200,
+  "sourceUrl": "https://drive.google.com/file/d/1l499KMH_vipgwqR7VOBGjTNm4qyQzXUX/preview?usp=embed_googleplus#page=1",
+  "processing": {
+    "tool": "pdfimages",
+    "mode": "original-jpeg",
+    "pdfSha256": "48b9942b048106e579cc6ae688349f67112aa119503d08da3a5546eddac13c6d",
+    "page": 1
+  },
+  "assetKey": "pages/175d385db3f70c559a500a3ceef89588f6dcbffcfc42c4988a67b9f6f8c7ffb6.jpg",
+  "kind": "first-page-cover",
+  "sourcePage": "tap-1/001.jpg"
+}
